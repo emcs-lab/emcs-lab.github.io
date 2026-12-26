@@ -1,0 +1,37 @@
+{% include lang.html %}<section class="page"><div class="wrap"><h1>{% if ko %}구성원{% else %}Team{% endif %}</h1></div></section>
+<section class="wrap lead-pi">
+  <img src="{{ a }}assets/img/team/yonghun-kim.jpg" alt="{% if ko %}김용훈 교수{% else %}Prof. Yonghun Kim{% endif %}">
+  <div>
+    <h2>{% if ko %}김용훈 교수 <span>Yonghun Kim, Ph.D.</span>{% else %}Yonghun Kim, Ph.D. <span>김용훈</span>{% endif %}</h2>
+    <p class="lead">{% if ko %}연구책임자. 충남대학교 기계공학부 부교수{% else %}Principal Investigator. Associate Professor, School of Mechanical Engineering, Chungnam National University{% endif %}</p>
+    <p>{% if ko %}연구실 공학4호관 223호 (E4-223)<br>전화 042-821-5650{% else %}Office E4-223, Engineering Building 4<br>Tel +82-42-821-5650{% endif %}<br><a href="mailto:Yonghun.kim@cnu.ac.kr">Yonghun.kim@cnu.ac.kr</a></p>
+    <p class="bio">{% if ko %}KAIST 기계공학과에서 학사, 석사, 박사 학위를 받았습니다. 박사과정에서 영구자석 동기 모터를 위한 외란 관측기 기반 강인 토크 제어와 새로운 약자속 제어법을 제안했습니다. 충남대학교에 부임하기 전에는 KAIST 친환경스마트자동차연구센터에서 연구조교수로 일했습니다.{% else %}Yonghun Kim received his B.S., M.S. and Ph.D. in Mechanical Engineering from KAIST, where his doctoral work introduced disturbance observer based robust torque control and a novel flux-weakening method for permanent magnet synchronous motors. Before joining CNU he was a research assistant professor at KAIST's Eco-friendly Smart Vehicle Research Center.{% endif %}</p>
+    <div class="cv">
+      <div><h3>{% if ko %}학력{% else %}Education{% endif %}</h3>
+        <dl>
+          <dt>2018</dt><dd>{% if ko %}<b>KAIST 기계공학 박사</b>영구자석동기모터의 외란 관측 기반 강인한 토크 제어 및 새로운 약자속 제어법 (지도교수: 김경수){% else %}<b>Ph.D. in Mechanical Engineering, KAIST</b>Disturbance Observer-Based Robust Torque Control and Novel Flux-weakening Control of Permanent Magnet Synchronous Motor (Advisor: Prof. Kyung-Soo Kim){% endif %}</dd>
+          <dt>2012</dt><dd>{% if ko %}<b>KAIST 기계공학 석사</b>BLDC 모터의 모델 기반 고장 진단 (지도교수: 김경수){% else %}<b>M.S. in Mechanical Engineering, KAIST</b>Model-based fault diagnosis for BLDC motors (Advisor: Prof. Kyung-Soo Kim){% endif %}</dd>
+          {% if ko %}<dt>2010.08</dt>{% else %}<dt>Aug. 2010</dt>{% endif %}<dd>{% if ko %}<b>KAIST 기계공학 학사</b>{% else %}<b>B.S. in Mechanical Engineering, KAIST</b>{% endif %}</dd>
+        </dl></div>
+      <div><h3>{% if ko %}경력{% else %}Professional experience{% endif %}</h3>
+        <dl>
+          {% if ko %}<dt>2025.03 ~</dt>{% else %}<dt>Mar. 2025 ~</dt>{% endif %}<dd>{% if ko %}<b>부교수</b>충남대학교 기계공학부{% else %}<b>Associate Professor</b>School of Mechanical Engineering, Chungnam National University{% endif %}</dd>
+          {% if ko %}<dt>2022.04 ~</dt>{% else %}<dt>Apr. 2022 ~</dt>{% endif %}<dd>{% if ko %}<b>(주)퓨처이브이 사외이사</b>겸직 승인. 대전 연구센터 부센터장(2024.01 ~), 센터장(~ 2023.12){% else %}<b>Outside Director, Future EV Co., Ltd.</b>Concurrent position approval. Daejeon research center vice manager (Jan. 2024 ~), manager (~ Dec. 2023){% endif %}</dd>
+          {% if ko %}<dt>2021.03 ~ 2024.02</dt>{% else %}<dt>Mar. 2021 ~ Feb. 2024</dt>{% endif %}<dd>{% if ko %}<b>조교수</b>충남대학교 기계공학부{% else %}<b>Assistant Professor</b>School of Mechanical Engineering, Chungnam National University{% endif %}</dd>
+          {% if ko %}<dt>2018.08 ~ 2021.02</dt>{% else %}<dt>Aug. 2018 ~ Feb. 2021</dt>{% endif %}<dd>{% if ko %}<b>연구조교수</b>KAIST 친환경스마트자동차연구센터{% else %}<b>Research Assistant Professor</b>Eco-friendly Smart Vehicle Research Center, KAIST{% endif %}</dd>
+        </dl></div>
+    </div>
+  </div>
+</section>
+{% if ko %}{% assign groups = "phd:박사과정,ms:석사과정,undergrad:학부연구생,alumni:졸업생,staff:행정" | split: "," %}{% else %}{% assign groups = "phd:Ph.D. students,ms:Master's students,undergrad:Undergraduate students,alumni:Alumni,staff:Administrative staff" | split: "," %}{% endif %}
+{% for g in groups %}{% assign kv = g | split: ":" %}{% assign ms = site.data.members | where: "group", kv[0] %}{% if ms.size > 0 %}
+<section class="wrap crew {{ kv[0] }}">
+  <h2>{{ kv[1] }}</h2>
+  <ul>
+  {% for m in ms %}
+    <li>{% if m.photo %}<img src="{{ a }}{{ m.photo }}" alt="{% if ko %}{{ m.name_ko }}{% else %}{{ m.name }}{% endif %}" loading="lazy">{% else %}<span class="ph" aria-hidden="true">{{ m.name | slice: 0 }}</span>{% endif %}
+      <div><h3>{% if ko and m.name_ko %}{{ m.name_ko }} <span>{{ m.name }}</span>{% else %}{{ m.name }}{% if m.name_ko %} <span>{{ m.name_ko }}</span>{% endif %}{% endif %}</h3>
+      {% if m.now %}<p class="now">{% if ko %}{{ m.now_ko | default: m.now }}{% else %}{{ m.now }}{% endif %}</p>{% endif %}<p>{{ m[k_role] | default: m.role }}</p>{% if m.joined %}<p>{% if ko %}{{ m.joined_ko | default: m.joined }}{% else %}{{ m.joined }}{% endif %}</p>{% endif %}{% if m.interest %}<p class="int">{% if ko %}{{ m.interest_ko | default: m.interest }}{% else %}{{ m.interest }}{% endif %}</p>{% endif %}{% if m.email %}<p><a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}{% if m.phone %}<p>{{ m.phone }}</p>{% endif %}</div></li>
+  {% endfor %}
+  </ul>
+</section>{% endif %}{% endfor %}

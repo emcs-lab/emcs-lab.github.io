@@ -1,0 +1,18 @@
+{% include lang.html %}<section class="page"><div class="wrap"><h1>{% if ko %}논문{% else %}Publications{% endif %}</h1>
+<p class="lead">{% if ko %}* 표시는 교신저자이며, 김용훈 교수의 이름은 굵게 표시했습니다.{% else %}* marks a corresponding author. Prof. Kim's name is in bold.{% endif %}</p></div></section>
+<section class="wrap pubs">
+  <div class="tools">
+    <div class="tabs" role="group" aria-label="{% if ko %}종류{% else %}Type{% endif %}">
+      <button data-f="all" aria-pressed="true">{% if ko %}전체{% else %}All{% endif %}</button><button data-f="journal" aria-pressed="false">{% if ko %}저널{% else %}Journals{% endif %}</button><button data-f="conference" aria-pressed="false">{% if ko %}국제 학회{% else %}International conferences{% endif %}</button><button data-f="domestic" aria-pressed="false">{% if ko %}국내 학회{% else %}Domestic conferences{% endif %}</button><button data-f="patent" aria-pressed="false">{% if ko %}특허{% else %}Patents{% endif %}</button>
+    </div>
+    <input id="q" type="search" placeholder="{% if ko %}제목, 저자, 학술지 검색{% else %}Search title, author or venue{% endif %}" aria-label="{% if ko %}논문 검색{% else %}Search publications{% endif %}">
+  </div>
+  <p id="none" hidden>{% if ko %}검색 결과가 없습니다. 다른 단어로 찾아보세요.{% else %}No publications match. Try another word.{% endif %}</p>
+{% if ko %}{% assign types = "journal:저널 논문,conference:국제 학회,domestic:국내 학회,patent:특허" | split: "," %}{% else %}{% assign types = "journal:Journal papers,conference:International conferences,domestic:Domestic conferences,patent:Patents" | split: "," %}{% endif %}
+{% for t in types %}{% assign kv = t | split: ":" %}{% assign ps = site.data.publications | where: "type", kv[0] %}
+  <section class="kind" data-type="{{ kv[0] }}"><h2>{{ kv[1] }}</h2>
+  {% assign years = ps | group_by: "year" | sort: "name" | reverse %}
+  {% for y in years %}<div class="year"><h3 class="y">{{ y.name }}</h3><ol class="list">{% for p in y.items %}{% include paper.html p=p %}{% endfor %}</ol></div>{% endfor %}
+  </section>
+{% endfor %}
+</section>

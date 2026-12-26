@@ -1,0 +1,684 @@
+# 논문, 학회, 특허 목록입니다. 새 항목은 같은 type의 맨 위에 추가하세요.
+# type: journal(국제 저널) / conference(국제 학회) / domestic(국내 학회) / patent(특허)
+# key: 겹치지 않는 이름. research.yml의 관련 논문에서 씁니다.
+# 국내 학회와 특허는 venue_ko(한국어)와 venue(영어)를 함께 적습니다. 제목과 저자는 원래 언어 그대로 둡니다.
+# title_en: 한국어 논문의 영어 제목. 영어 화면에서는 title 대신 나옵니다. (선택)
+# note: "Under review", 수상 내역 등을 배지로 표시합니다. (선택)
+
+- type: "journal"
+  key: R2
+  num: "*"
+  year: 2024
+  authors: "Kim, S. K., Lim, S., Peng, S., <b>Kim, Y.*</b>, & Ahn, C. K.*"
+  title: "Observer-Based Adaptive Speed Tracking System for Permanent Magnet Synchronous Motor with Variable Critical Damping Performance"
+  venue: "IEEE Transactions on Power Electronics"
+  note: "Under review"
+
+- type: "journal"
+  key: R1
+  num: "*"
+  year: 2024
+  authors: "<b>Kim, Y.*</b>, Lee, H. S., & Kim, S. K.*"
+  title: "Disturbance Observer-Based Multi-Loop Proportional-Type Feedback System for Output Voltage Regulation Applications of Three-Phase AC/DC Power Converters"
+  venue: "Scientific Reports"
+  note: "Under review"
+
+- type: "journal"
+  key: J28
+  num: "28"
+  year: 2025
+  authors: "Lee, H., Kim, D., Park, H. C., Kim, S. K., & <b>Kim, Y.*</b>"
+  title: "Disturbance observer based multiloop proportional feedback system for output voltage regulation in three phase AC to DC converters"
+  venue: "Scientific Reports, 15(1), 42605"
+
+- type: "journal"
+  key: J27
+  num: "27"
+  year: 2025
+  authors: "Seok-Kyoon Kim, <b>Yonghun Kim*</b>, Wei Xing Zheng, & Choon Ki Ahn*"
+  title: "LPF-based Adaptive Observer for Speed and Acceleration Estimations of Electric Motor Drive Applications Without System Model Dependence"
+  venue: "IEEE Transactions on Instrumentation and Measurement"
+
+- type: "journal"
+  key: J26
+  num: "26"
+  year: 2025
+  authors: "<b>Kim, Y.</b>, Zheng, W. X., Kim, S. K.*, & Ahn, C. K.*"
+  title: "Output-Feedback Critical Damping Double Integral Angular Velocity Control with Model-Free Observer for Quadcopter Applications"
+  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers"
+
+- type: "journal"
+  key: J25
+  num: "25"
+  year: 2025
+  authors: "Kim, S. K., <b>Kim, Y.*</b>, Agarwal, R. K., & Ahn, C. K.*"
+  title: "Adaptive Output-Feedback Synchronizer for Servo Drive Positioning Applications via Decentralized Feedback Loop Intelligence"
+  venue: "IEEE Transactions on Industrial Electronics"
+
+- type: "journal"
+  key: J24
+  num: "24"
+  year: 2025
+  authors: "<b>Kim, Y.</b>, Kim, S. K., Liu, J., Qiu, J., & Ahn, C. K."
+  title: "Intelligent Inner Loop-Based Output-Feedback System for DC/DC Power Converters With Model-Free Observer"
+  venue: "IEEE Transactions on Power Electronics"
+
+- type: "journal"
+  key: J23
+  num: "23"
+  year: 2024
+  authors: "Park, J. K., Kim, D., Kim, S. K., & <b>Kim, Y.*</b>"
+  title: "Order Reduction Adaptive Current Tracking Control with Proportional-Integral-Type Filter for MAGLEV Applications"
+  venue: "Machines"
+  note: "Under review"
+
+- type: "journal"
+  key: J22
+  num: "22"
+  year: 2024
+  authors: "Lim, S., Kim, S. K., <b>Kim, Y.*</b>, Zheng, W. X., & Ahn, C. K.*"
+  title: "Pole-Zero Cancellation Speed and Acceleration Filtering Technique with Disturbance Observer for Servo Drive Applications without Model Information"
+  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers"
+
+- type: "journal"
+  key: J21
+  num: "21"
+  year: 2024
+  authors: "Lee, H.*, Oh, S., Kim, K. S., Kim, S. K., & <b>Kim, Y.*</b>"
+  title: "Model-Free Filter-Based Trajectory Tracking Controller for Two-Wheeled Vehicles through PZC Technique"
+  venue: "Vehicles"
+
+- type: "journal"
+  key: J20
+  num: "20"
+  year: 2024
+  authors: "Kim, S. K., Ahn, C. K.*, & <b>Kim, Y.*</b>"
+  title: "Second-Order Order-Reduction Speed and Acceleration Estimators for Servo Systems via Model-Free Adaptive Observer Design Technique"
+  venue: "IEEE Transactions on Industrial Electronics"
+
+- type: "journal"
+  key: J19
+  num: "19"
+  year: 2024
+  authors: "Choi, H. S., <b>Kim, Y.*</b>, & Kim, S. K."
+  title: "Variable Bandwidth Technique-Based Current Control for Permanent Magnet Synchronous Motors"
+  venue: "Scientific Reports"
+
+- type: "journal"
+  key: J18
+  num: "18"
+  year: 2024
+  authors: "<b>Kim, Y.</b>, Lim, S., Kang, H., Kim, S. K.*, Ahn, C. K.*, & Agarwal, R. K."
+  title: "Observer-Based Pole-Zero Cancellation Trajectory-Tracking Control for Two-Wheeled Vehicles With Performance Recovery Property"
+  venue: "IEEE Transactions on Intelligent Vehicles"
+
+- type: "journal"
+  key: J17
+  num: "17"
+  year: 2024
+  authors: "Lee, H. S., <b>Kim, Y.*</b>, & Kim, S. K.*"
+  title: "Current Sensorless Pole-Zero Cancellation Output Voltage Control for Uninterruptible Power Supply Systems with a Three-Phase Inverter"
+  venue: "Energies"
+
+- type: "journal"
+  key: J16
+  num: "16"
+  year: 2023
+  authors: "<b>Kim, Y.</b>, Ye, H., Lim, S., & Kim, S. K.*"
+  title: "Observer-Based Nonlinear Proportional–Integral–Integral Speed Control for Servo Drive Applications via Order Reduction Technique"
+  venue: "Actuators"
+
+- type: "journal"
+  key: J15
+  num: "15"
+  year: 2022
+  authors: "Lee, H. C., Lee, H., Lee, J. K., Choi, H. D., Choi, K., <b>Kim, Y.*</b>, & Kim, S. K.*"
+  title: "Output-Feedback Multi-Loop Positioning Technique via Dual Motor Synchronization Approach for Elevator System Applications"
+  venue: "Energies"
+
+- type: "journal"
+  key: J14
+  num: "14"
+  year: 2021
+  authors: "Lim, S., Kim, S. K., & <b>Kim, Y.*</b>"
+  title: "Active Damping Injection Output Voltage Control with Dynamic Current Cut-off Frequency for DC/DC Buck Converters"
+  venue: "Energies"
+
+- type: "journal"
+  key: J13
+  num: "13"
+  year: 2021
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, S. K., & Kim, K. S."
+  title: "Computationally Efficient Model Predictive Torque Control of Permanent Magnet Synchronous Machines Using Numerical Techniques"
+  venue: "IEEE Transactions on Control Systems Technology"
+
+- type: "journal"
+  key: J12
+  num: "12"
+  year: 2020
+  authors: "<b>Kim, Y.</b>, Kim, S. K., & Ahn, C. K."
+  title: "Variable-performance Proportional-type Angle-filtering System for Motor Drives"
+  venue: "IEEE Transactions on Circuits and Systems II: Express Briefs"
+
+- type: "journal"
+  key: J11
+  num: "11"
+  year: 2020
+  authors: "<b>Kim, Y.</b>, Kim, K. S., & Kim, S. K."
+  title: "Velocity-Sensorless Decentralized Tension Control for Roll-to-Roll Printing Machines"
+  venue: "IEEE Access, 8, 93682-93691"
+
+- type: "journal"
+  key: J10
+  num: "10"
+  year: 2020
+  authors: "<b>Kim, Y.</b>, Kim, S. K., & Ahn, C. K."
+  title: "Variable Cut-off Frequency Observer-based Position Tracking Control for Ball-Beam Systems without Velocity and Current Feedback Considering Actuator Dynamics"
+  venue: "IEEE Transactions on Circuits and Systems I"
+
+- type: "journal"
+  key: J9
+  num: "9"
+  year: 2020
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, S. K., & Kim, K. S."
+  title: "Current and Position Sensor Fault Diagnosis Algorithm for PMSM Drives Based on Robust State Observer"
+  venue: "IEEE Transactions on Industrial Electronics"
+
+- type: "journal"
+  key: J8
+  num: "8"
+  year: 2020
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, K. S., & Kim, S. K."
+  title: "Real-Time Optimal Torque Control of Interior Permanent Magnet Synchronous Motors Based on a Numerical Optimization Technique"
+  venue: "IEEE Transactions on Control Systems Technology"
+
+- type: "journal"
+  key: J7
+  num: "7"
+  year: 2020
+  authors: "Kim, S. K., <b>Kim, Y.</b>, & Ahn, C. K."
+  title: "Energy-Shaping Speed Controller with Time-Varying Damping Injection for Permanent-Magnet Synchronous Motors"
+  venue: "IEEE Transactions on Circuits and Systems II: Express Briefs"
+
+- type: "journal"
+  key: J6
+  num: "6"
+  year: 2020
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, S. K., & Kim, K. S."
+  title: "Auto-calibration of position offset for PMSM drives with uncertain parameters"
+  venue: "Electronics Letters"
+
+- type: "journal"
+  key: J5
+  num: "5"
+  year: 2019
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, K. S., & Kim, S. K."
+  title: "Output voltage tracking controller embedding auto-tuning algorithm for DC/DC boost converters"
+  venue: "IET Power Electronics, 12(14), 3767-3773"
+
+- type: "journal"
+  key: J4
+  num: "4"
+  year: 2019
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, K. S., & Kim, S. K."
+  title: "Using the stator current ripple model for real-time estimation of full parameters of a permanent magnet synchronous motor"
+  venue: "IEEE Access, 7, 33369-33379"
+
+- type: "journal"
+  key: J3
+  num: "3"
+  year: 2018
+  authors: "<b>Kim, Y.</b>, Seo, H. T., Kim, S. K., & Kim, K. S."
+  title: "A robust current controller for uncertain permanent magnet synchronous motors with a performance recovery property for electric power steering applications"
+  venue: "Energies, 11(5), 1224"
+
+- type: "journal"
+  key: J2
+  num: "2"
+  year: 2014
+  authors: "Kim, Y. K., Jang, I. G., <b>Kim, Y.</b>, Kim, K. S., & Kim, S."
+  title: "Structural optimization of a novel 6-DOF pose sensor system for enhancing noise robustness at a long distance"
+  venue: "IEEE Transactions on Industrial Electronics, 61(10), 5622-5631"
+
+- type: "journal"
+  key: J1
+  num: "1"
+  year: 2013
+  authors: "Kim, Y. K., <b>Kim, Y.</b>, Jung, Y. S., Jang, I. G., Kim, K. S., Kim, S., & Kwak, B. M."
+  title: "Developing accurate long-distance 6-DOF motion detection with one-dimensional laser sensors: Three-beam detection system"
+  venue: "IEEE Transactions on Industrial Electronics, 60(8), 3386-3395"
+
+- type: "conference"
+  key: C15
+  num: "17"
+  year: 2026
+  authors: "Choi, H. S., Kim, K. S., & <b>Kim, Y.</b>"
+  title: "ANN-Model Based Adaptive Flux-Linkage Map"
+  venue: "IEEE Energy Conversion Congress and Expo (ECCE), Vancouver, Canada"
+
+- type: "conference"
+  key: C6
+  num: "16"
+  year: 2026
+  authors: "Kim, D., Park, J. H., Lee, Y., You, W., Jeon, Y., Park, K. B., & <b>Kim, Y.</b>"
+  title: "Equivalent-LC-Prior 13-State Grid-Following Digital Twin for 220kW BESS-PCS: Identification, Stability, and Replay Validation from SCADA Logs"
+  venue: "26th International Conference on Control, Automation and Systems (ICCAS), Sapporo, Japan"
+
+- type: "conference"
+  key: C16
+  num: "15"
+  year: 2023
+  authors: "Lee, H. C., & <b>Kim, Y.</b>"
+  title: "Order Reduction Positioning for Servo Motors Based on Active Disturbance Rejection Control Technique"
+  venue: "23rd International Conference on Control, Automation and Systems (ICCAS), Yeosu, Korea"
+
+- type: "conference"
+  key: C7
+  num: "14"
+  year: 2022
+  authors: "Jang, B., Han, S., <b>Kim, Y.</b>, & Kim, K. S."
+  title: "Disturbance Observer-based Robust Speed Control of Autonomous In-Wheel Driven Electric Vehicle"
+  venue: "13th Asian Control Conference (ASCC), Jeju, Korea"
+
+- type: "conference"
+  key: C17
+  num: "13"
+  year: 2022
+  authors: "Jeon, H., Park, J. K., Choi, K., Kim, K. S., & <b>Kim, Y.</b>"
+  title: "Generalized high-order disturbance observer for a nonlinear system in time series expansion"
+  venue: "ICNCT 2022, Jeju, Korea"
+
+- type: "conference"
+  key: C8
+  num: "12"
+  year: 2020
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, S. K., & Kim, K. S."
+  title: "Proportional-Type Current Control of Permanent Magnet Synchronous Motor with Improved Transient Performance over a Wide Speed Range"
+  venue: "20th International Conference on Control, Automation and Systems (ICCAS), Busan, Korea"
+
+- type: "conference"
+  key: C9
+  num: "11"
+  year: 2019
+  authors: "Choi, K., <b>Kim, Y.</b>, Kim, K. S., & Kim, S. K."
+  title: "A Fast and Accurate Numerical Method for Optimal Torque Control of Interior Permanent Magnet Synchronous Motors"
+  venue: "19th International Conference on Control, Automation and Systems (ICCAS), Jeju, Korea"
+
+- type: "conference"
+  key: C5
+  num: "10"
+  year: 2019
+  authors: "<b>Kim, Y. H.</b>, Choi, K., Kim, S. K., & Kim, K. S."
+  title: "A disturbance observer based approach to current control of PMSM drives for torque ripple reduction"
+  venue: "IFAC CSGRES 2019, 206-209"
+
+- type: "conference"
+  key: C10
+  num: "9"
+  year: 2019
+  authors: "Choi, K., <b>Kim, Y.</b>, & Kim, K. S."
+  title: "Comparative Study of LMI, BMI and SQP Methods for Optimal Torque Control of PMSMs"
+  venue: "IEEE Transportation Electrification Conference and Expo, Asia-Pacific (ITEC Asia-Pacific)"
+
+- type: "conference"
+  key: C4
+  num: "8"
+  year: 2015
+  authors: "<b>Kim, Y.</b>, Kim, S., & Kim, K. S."
+  title: "A Novel Disturbance Observer Based Robust Current-Control for a PMSM Drive System"
+  venue: "IEEE 54th Conference on Decision and Control (CDC), Japan"
+
+- type: "conference"
+  key: C3
+  num: "7"
+  year: 2015
+  authors: "<b>Kim, Y.</b>, Kim, S., & Kim, K. S."
+  title: "A DOB based Robust Current Control of Permanent Magnet Synchronous Motor"
+  venue: "15th International Conference on Control, Automation and Systems (ICCAS), Busan, Korea"
+
+- type: "conference"
+  key: C11
+  num: "6"
+  year: 2014
+  authors: "Lim, T. G., <b>Kim, Y.</b>, Kim, P., Kim, S., Kim, Y. K., & Ahn, S. J."
+  title: "A Visual Measurement System for Coil Shipping Automation"
+  venue: "International Symposium on Optomechatronic Technologies (ISOT), USA"
+
+- type: "conference"
+  key: C2
+  num: "5"
+  year: 2014
+  authors: "<b>Kim, Y.</b>, Kim, P., Cho, K., Hong, Y. S., Kim, S., Kim, K. S., … & Lim, T. G."
+  title: "Remote position detection of steel coils using 2D laser scanners: Two-line-tracker"
+  venue: "14th International Conference on Control, Automation and Systems (ICCAS), Korea"
+
+- type: "conference"
+  key: C1
+  num: "4"
+  year: 2012
+  authors: "<b>Kim, Y.</b>, Kim, Y. K., Kim, K. S., Kim, S., Kwak, B. M., Jung, Y. S., … & Kim, E. H."
+  title: "Structure optimization of 1-D laser sensors assembly for robust 6-DOF measurement"
+  venue: "IEEE International Systems Conference (SysCon), Canada"
+
+- type: "conference"
+  key: C12
+  num: "3"
+  year: 2012
+  authors: "Jung, Y., Jang, I. G., Kwak, B. M., Kim, Y. K., <b>Kim, Y.</b>, Kim, S., Kim, K. S., & Kim, E. H."
+  title: "Advanced sensing system of crane spreader motion (for Mobile Harbor)"
+  venue: "IEEE International Systems Conference (SysCon), Canada"
+
+- type: "conference"
+  key: C13
+  num: "2"
+  year: 2012
+  authors: "Kim, Y. K., <b>Kim, Y.</b>, Kim, K. S., Kim, S., Kwak, B. M., Jang, I. G., Jung, Y. S., & Kim, E. H."
+  title: "Developing a robust sensing system for remote relative 6-DOF motion using 1-D laser sensors"
+  venue: "IEEE International Systems Conference (SysCon), Canada"
+
+- type: "conference"
+  key: C14
+  num: "1"
+  year: 2011
+  authors: "Jung, Y. S., Kim, Y. K., <b>Kim, Y.</b>, Yu, Y., Kim, E. H., Jang, I. G., Kim, S., Kwak, B. M., & Kim, K. S."
+  title: "Robust measurement of spreader motion for mobile harbor"
+  venue: "Society for Design and Process Science (SDPS) Conference"
+
+- type: "domestic"
+  key: D10
+  num: "25"
+  year: 2026
+  authors: "박재형, 김동빈, <b>김용훈</b>"
+  title: "220 kW BESS-PCS 계통추종 인버터의 14차 디지털 트윈: 등가 LC 식별, 제어 계수 보정 및 내부 변수 검증"
+  title_en: "14-State Grid-Following Digital Twin of a 220 kW BESS-PCS: Equivalent-LC Identification, Controller Calibration, and Internal-Variable Validation"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
+  venue_ko: "2026년 ICROS 대전·충청지부 학술발표회"
+
+- type: "domestic"
+  key: D11
+  num: "24"
+  year: 2026
+  authors: "이중연, 성한별, 박동현, <b>김용훈</b>"
+  title: "맥동 부하를 갖는 전동 압축기용 IPMSM의 확장 상태 관측기 기반 센서리스 속도 제어"
+  title_en: "ESO-Based Sensorless Speed Control of an IPMSM for an Electric Scroll Compressor under Pulsating Load"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
+  venue_ko: "2026년 ICROS 대전·충청지부 학술발표회"
+
+- type: "domestic"
+  key: D12
+  num: "23"
+  year: 2026
+  authors: "최준서, 김동빈, <b>김용훈</b>"
+  title: "휠 속도 추정 필터의 온라인 학습을 이용한 전기자동차 능동감쇠 제어의 시뮬레이션 검증"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
+  venue_ko: "2026년 ICROS 대전·충청지부 학술발표회"
+
+- type: "domestic"
+  key: D13
+  num: "22"
+  year: 2026
+  authors: "성한별, 이중연, 박동현, <b>김용훈</b>"
+  title: "센서리스 IPMSM의 PLL 주파수 스케줄링을 위한 리플 감쇠 및 추종오차 해석"
+  title_en: "Analysis of Ripple Attenuation and Tracking Error for PLL Frequency Scheduling in Sensorless IPMSM Drives"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
+  venue_ko: "2026년 ICROS 대전·충청지부 학술발표회"
+
+- type: "domestic"
+  key: D14
+  num: "21"
+  year: 2026
+  authors: "박진수, 박민혁, 박주태, 안동률, <b>김용훈</b>"
+  title: "휴머노이드 관절 인버터용 소형 액침 냉각 모듈의 냉각 성능 검증"
+  title_en: "Cooling Performance Verification of a Compact Immersion Cooling Module for Humanoid Joint Inverters"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
+  venue_ko: "2026년 ICROS 대전·충청지부 학술발표회"
+
+- type: "domestic"
+  key: D15
+  num: "20"
+  year: 2025
+  authors: "유강록, 서민규, 김동빈, 성한별, <b>김용훈</b>"
+  title: "전달함수 기반 휠 속도 추정을 활용한 Anti-Jerk 제어기법"
+  title_en: "Transfer Function-Based Wheel Speed Estimation for Anti-Jerk Control"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2025"
+  venue_ko: "2025년 ICROS 대전·충청지부 학술대회"
+  note: "Best Paper Award"
+
+- type: "domestic"
+  key: D16
+  num: "19"
+  year: 2025
+  authors: "함준식, 이현철, 최준서, <b>김용훈</b>"
+  title: "LSTM 신경 상태공간 모델을 이용한 자율주행 차량의 모델 예측 제어"
+  title_en: "Model Predictive Control of Autonomous Vehicle Using an LSTM Neural State-Space Model"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2025"
+  venue_ko: "2025년 ICROS 대전·충청지부 학술대회"
+
+- type: "domestic"
+  key: D21
+  num: "18"
+  year: 2024
+  authors: "예현호, <b>김용훈</b>"
+  title: "모델오차와 외란에 강인한 Linear Motor Track 시스템의 외란 관측기반 위치 제어 기법"
+  venue: "Korean Hydrogen and New Energy Society 2024 Autumn Conference"
+  venue_ko: "2024 한국수소및신에너지학회 추계학술대회"
+
+- type: "domestic"
+  key: D1
+  num: "17"
+  year: 2024
+  authors: "김동빈, 서민규, 함준식, 유강록, <b>김용훈</b>"
+  title: "자동 파라미터 튜닝 및 외란 관측기를 적용한 EPS 모터 제어 시스템 개발 및 성능 향상 분석"
+  venue: "KSPE 2024 Autumn Conference"
+  venue_ko: "2024 한국정밀공학회 추계학술대회"
+
+- type: "domestic"
+  key: D2
+  num: "16"
+  year: 2024
+  authors: "예현호, 유강록, 김현창, 김경록, 이현일, <b>김용훈</b>"
+  title: "모델오차와 외란에 강인한 Linear Motor Track 시스템의 외란 관측 기반 위치 제어기법"
+  venue: "KSPE 2024 Autumn Conference"
+  venue_ko: "2024 한국정밀공학회 추계학술대회"
+
+- type: "domestic"
+  key: D17
+  num: "15"
+  year: 2024
+  authors: "서민규, 김동빈, <b>김용훈</b>"
+  title: "외란 관측기를 적용한 EPS 모터 제어 시스템 개발 및 성능 향상 분석"
+  title_en: "Development and Performance Enhancement Analysis of an EPS Motor Control System with a Disturbance Observer"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2024"
+  venue_ko: "2024년 ICROS 대전·충청지부 학술대회"
+
+- type: "domestic"
+  key: D18
+  num: "14"
+  year: 2024
+  authors: "이현일, 함준식, <b>김용훈</b>"
+  title: "모델 예측 제어와 포텐셜 필드 기반의 자율주행 긴급 충돌 회피"
+  title_en: "Emergency Collision Avoidance in Autonomous Driving Based on Model Predictive Control and Potential Field"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2024"
+  venue_ko: "2024년 ICROS 대전·충청지부 학술대회"
+
+- type: "domestic"
+  key: D19
+  num: "13"
+  year: 2024
+  authors: "신가은, 이진이, <b>김용훈</b>, 박종원"
+  title: "모바일 유압 매니퓰레이터의 효율적 제어를 위한 유량 추정"
+  title_en: "Flow Rate Estimation of Mobile Hydraulic Manipulator"
+  venue: "ICROS Daejeon-Chungcheong Branch Conference 2024"
+  venue_ko: "2024년 ICROS 대전·충청지부 학술대회"
+
+- type: "domestic"
+  key: D3
+  num: "12"
+  year: 2024
+  authors: "남기현, 임성준, 김경수, <b>김용훈</b>"
+  title: "Electric Power Steering 시스템의 토크 추종 방법 및 시뮬레이터"
+  venue: "KSAE 2024 Spring Conference"
+  venue_ko: "2024 한국자동차공학회 춘계학술대회"
+
+- type: "domestic"
+  key: D4
+  num: "11"
+  year: 2024
+  authors: "이현일, 예현호, 이현철, 성한별, 오상윤, <b>김용훈</b>"
+  title: "자율주행 제초로봇 시스템의 설계 및 구동"
+  venue: "19th Korea Robotics Society Annual Conference (KRoC 2024)"
+  venue_ko: "2024년 제19회 한국로봇종합학술대회"
+
+- type: "domestic"
+  key: D22
+  num: "10"
+  year: 2024
+  authors: "오상윤, 이현철, 성한별, 이현일, 예현호, <b>김용훈</b>, 김경수"
+  title: "자율주행 제초로봇 주행제어기의 설계 및 분석"
+  title_en: "Design and Analysis of Controller for Autonomous Weeding Robot"
+  venue: "19th Korea Robotics Society Annual Conference (KRoC 2024)"
+  venue_ko: "2024년 제19회 한국로봇종합학술대회"
+
+- type: "domestic"
+  key: D23
+  num: "9"
+  year: 2023
+  authors: "오상윤, 이현철, 김경수, <b>김용훈</b>"
+  title: "자율주행기술 적용 예초로봇의 설계 및 제어"
+  title_en: "Design and Control of Weeding Robot with Autonomous Driving Technology"
+  venue: "KSME Dynamics and Control Division 2023 Spring Conference"
+  venue_ko: "대한기계학회 동역학 및 제어부문 2023년 춘계학술대회"
+
+- type: "domestic"
+  key: D20
+  num: "8"
+  year: 2022
+  authors: "<b>김용훈</b>, 이경민, 유상석, 이호식, 전현진, 김광일"
+  title: "수소버스의 종방향 동역학 시뮬레이션을 이용한 사양 검토 연구"
+  title_en: "A Study on Specification Guide Using Longitudinal Dynamics Simulation of Hydrogen Bus"
+  venue: "KSAE 2022 Autumn Conference"
+  venue_ko: "2022 한국자동차공학회 추계학술대회"
+
+- type: "domestic"
+  key: D5
+  num: "7"
+  year: 2022
+  authors: "이현철, 오상윤, 이현일, 예현호, 김경수, <b>김용훈</b>"
+  title: "자율주행기술 적용 제초로봇"
+  venue: "ICROS Daejeon-Chungcheong Branch Joint Conference 2022"
+  venue_ko: "2022년 ICROS 대전충청지부 공동학술대회"
+
+- type: "domestic"
+  key: D6
+  num: "6"
+  year: 2017
+  authors: "<b>김용훈</b>, 김수현, 김경수"
+  title: "A Novel Disturbance Observer Based Robust Current-Control for a PMSM Drive System"
+  venue: "32nd ICROS Annual Conference (2017)"
+  venue_ko: "2017년도 제 32회 제어로봇시스템학회 학술대회 (ICROS, 2017)"
+
+- type: "domestic"
+  key: D7
+  num: "5"
+  year: 2016
+  authors: "<b>김용훈</b>, 김수현, 김경수, 한민우"
+  title: "외란 관측기를 이용한 전자 파워 스티어링의 중앙 복원 로직"
+  venue: "31st ICROS Annual Conference (2016)"
+  venue_ko: "2016년도 제 31회 제어로봇시스템학회 학술대회 (ICROS, 2016)"
+
+- type: "domestic"
+  key: D8
+  num: "4"
+  year: 2015
+  authors: "<b>김용훈</b>, 김수현, 김경수"
+  title: "외란 관측기 기반 PMSM의 역기전력 보상을 통한 강인 전류 제어"
+  venue: "30th ICROS Annual Conference (2015)"
+  venue_ko: "2015년도 제 30회 제어로봇시스템학회 학술대회 (ICROS, 2015)"
+  note: "Best Student Awards"
+
+- type: "domestic"
+  key: D9
+  num: "3"
+  year: 2011
+  authors: "<b>김용훈</b>, 김영근, 정윤섭, 김경수, 김수현"
+  title: "2D 레이져 센서를 이용한 원거리 자세 변화 측정 알고리즘"
+  venue: "KSPE Conference 2011"
+  venue_ko: "2011 한국정밀공학회"
+
+- type: "domestic"
+  key: D24
+  num: "2"
+  year: 2011
+  authors: "김영근, <b>김용훈</b>, 정윤섭, 김경수, 김수현"
+  title: "2D 레이저를 사용한 화물선 상대적 위치 원거리 측정 알고리즘"
+  venue: "KSPE Conference 2011"
+  venue_ko: "2011 한국정밀공학회"
+
+- type: "domestic"
+  key: D25
+  num: "1"
+  year: 2009
+  authors: "김평강, <b>김용훈</b>, 신영준, 김경수"
+  title: "Zero Moment Crane 안정화 통합제어시스템 개발"
+  venue: "ICROS Conference 2009"
+  venue_ko: "2009 제어로봇시스템학회"
+
+- type: "patent"
+  key: P6
+  num: "Intl. 2"
+  num_ko: "해외 2"
+  year: 2017
+  authors: "Min Woo Han, Woo Je Sung, Jong Ho Lee, Kyung Soo Kim and <b>Yong Hun Kim</b>"
+  title: "Motor Control System and Method for Compensating Disturbance"
+  venue: "Joint with Hyundai Motor Company and KAIST, last registered Apr. 20, 2017 (US, China)"
+  venue_ko: "현대자동차주식회사/한국과학기술원 공동, 최종등록일자 2017-04-20 (미국, 중국)"
+
+- type: "patent"
+  key: P5
+  num: "Intl. 1"
+  num_ko: "해외 1"
+  year: 2017
+  authors: "Min Woo Han, Woo Je Sung, Jong Ho Lee, Sung Jun Kim, Kyung Soo Kim and <b>Yong Hun Kim</b>"
+  title: "System for Compensating for Disturbance of Motor for Motor Driven Power Steering"
+  venue: "Joint with Hyundai Motor Company and KAIST, last registered Jul. 7, 2017 (US, China, Germany)"
+  venue_ko: "현대자동차주식회사/한국과학기술원 공동, 최종등록일자 2017-07-07 (미국, 중국, 독일)"
+
+- type: "patent"
+  key: P4
+  num: "KR 4"
+  num_ko: "국내 4"
+  year: 2017
+  authors: "한민우, 성우제, 이종호, 김성준, 김경수, <b>김용훈</b>"
+  title: "전동식 파워 스티어링용 모터의 외란 보상 시스템"
+  venue: "Registered May 11, 2017 (Korea)"
+  venue_ko: "등록일자 2017년 5월 11일"
+
+- type: "patent"
+  key: P3
+  num: "KR 3"
+  num_ko: "국내 3"
+  year: 2014
+  authors: "김영근, 김경수, 김수현, <b>김용훈</b>"
+  title: "레이저 센서 기반 비접촉식 6-자유도 운동 측정 방법"
+  venue: "Registered Aug. 25, 2014 (Korea)"
+  venue_ko: "등록일자 2014년 8월 25일"
+
+- type: "patent"
+  key: P2
+  num: "KR 2"
+  num_ko: "국내 2"
+  year: 2014
+  authors: "김경수, 김영근, <b>김용훈</b>, 장인권"
+  title: "2차원 레이저 센서를 이용한 대상 물체의 6 자유도 운동 산출 방법"
+  venue: "Registered May 28, 2014 (Korea)"
+  venue_ko: "등록일자 2014년 5월 28일"
+
+- type: "patent"
+  key: P1
+  num: "KR 1"
+  num_ko: "국내 1"
+  year: 2014
+  authors: "김경수, 김영근, <b>김용훈</b>, 장인권"
+  title: "최적화 설계를 통한 레이저 센서 기반 6자유도 운동 측정 장치"
+  venue: "Registered Feb. 11, 2014 (Korea)"
+  venue_ko: "등록일자 2014년 2월 11일"

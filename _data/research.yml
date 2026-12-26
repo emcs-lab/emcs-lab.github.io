@@ -1,0 +1,205 @@
+# 연구 분야입니다. 첫 화면, Research 목록, 상세 페이지(research/<slug>.html)에 함께 쓰입니다.
+# title, short, keywords, lead, body, caption은 영어 화면에, _ko가 붙은 값은 한국어 화면에 나옵니다.
+# pubs: 관련 논문. publications.yml의 key 값을 적습니다.
+# figures: 그림. sheet: true는 흰 바탕의 그래프나 도식에 씁니다.
+
+- slug: torque
+  title: "PMSM Robust Torque Control"
+  title_ko: "PMSM 강인 토크 제어"
+  short: "Disturbance observer based torque control and flux-weakening strategies for traction and compressor motors, robust to parameter drift and inverter nonlinearity."
+  short_ko: "견인 모터와 압축기 모터를 위한 외란 관측기 기반 토크 제어와 약자속 제어. 파라미터 변화와 인버터 비선형성에도 성능을 유지합니다."
+  keywords: ["DOB", "Flux weakening", "MTPA", "MPTC", "Parameter estimation"]
+  keywords_ko: ["외란 관측기(DOB)", "약자속 제어", "MTPA", "MPTC", "파라미터 추정"]
+  lead: "How do you get the torque you asked for from a motor whose parameters you never quite know? We treat every model mismatch as a disturbance, estimate it online, and cancel it inside the current loop."
+  lead_ko: "파라미터를 정확히 알 수 없는 모터에서 어떻게 원하는 토크를 얻을 수 있을까요? 모델과 실제의 차이를 모두 외란으로 보고, 실시간으로 추정해 전류 제어 루프 안에서 상쇄합니다."
+  body: |
+    <p>The permanent magnet synchronous motor is the workhorse of electric vehicles, but its inductances, resistance and flux linkage drift with temperature, saturation and aging. A current controller tuned for the nominal motor loses bandwidth and torque accuracy in the field.</p>
+    <h3>Disturbance observer based current control</h3>
+    <p>Our core approach, developed since Prof. Kim's doctoral work at KAIST, lumps back-EMF coupling, parameter error and inverter nonlinearity into a single disturbance per axis and estimates it with an observer. The resulting controller recovers the nominal closed-loop response under uncertainty, a property we call performance recovery, and has been applied to electric power steering motors and general servo drives.</p>
+    <h3>Flux weakening and optimal torque</h3>
+    <p>Above base speed the voltage limit binds. We design flux-weakening laws that respect current and voltage circles without lookup tables, and computationally efficient model predictive torque control that solves the optimal current reference numerically in real time on a production DSP.</p>
+    <h3>Variable bandwidth and auto-calibration</h3>
+    <p>Recent work tunes the current-loop bandwidth online according to operating point, and auto-calibrates the position sensor offset and full motor parameters from stator current ripple, so a drive can commission itself without a test bench.</p>
+    <ul><li>Observer-based current loops with performance recovery under parameter uncertainty</li><li>Numerical MTPA / MPTC with hard real-time budgets</li><li>Online parameter and offset calibration from current measurements</li></ul>
+  body_ko: |
+    <p>영구자석 동기 모터는 전기자동차의 핵심 구동원이지만, 인덕턴스와 저항, 쇄교 자속은 온도와 자기 포화, 노화에 따라 변합니다. 공칭 모터에 맞춰 조정한 전류 제어기는 실제 운전 환경에서 대역폭과 토크 정확도가 떨어집니다.</p>
+    <h3>외란 관측기 기반 전류 제어</h3>
+    <p>김용훈 교수의 KAIST 박사 연구에서 시작해 발전시켜 온 핵심 기법입니다. 역기전력 간섭, 파라미터 오차, 인버터 비선형성을 축마다 하나의 외란으로 묶어 관측기로 추정합니다. 이렇게 만든 제어기는 불확실성이 있어도 공칭 폐루프 응답을 회복하며, 이 성질을 성능 회복이라고 부릅니다. 전동식 조향장치 모터와 일반 서보 구동에 적용해 왔습니다.</p>
+    <h3>약자속 제어와 최적 토크</h3>
+    <p>기저 속도 이상에서는 전압 한계가 제약이 됩니다. 룩업 테이블 없이 전류원과 전압원 제약을 지키는 약자속 제어 법칙을 설계하고, 양산용 DSP에서 최적 전류 지령을 실시간으로 계산하는 효율적인 모델 예측 토크 제어를 개발합니다.</p>
+    <h3>가변 대역폭과 자동 보정</h3>
+    <p>최근에는 운전점에 따라 전류 루프 대역폭을 실시간으로 조정하고, 고정자 전류 리플로부터 위치 센서 오프셋과 모터의 전체 파라미터를 자동 보정하는 연구를 하고 있습니다. 시험 벤치 없이도 구동 시스템이 스스로 초기 설정을 마칠 수 있습니다.</p>
+    <ul><li>파라미터 불확실성에서도 성능을 회복하는 관측기 기반 전류 루프</li><li>엄격한 실시간 조건을 만족하는 수치 최적화 MTPA / MPTC</li><li>전류 측정만으로 수행하는 파라미터 및 오프셋 실시간 보정</li></ul>
+  pubs: [J3, J4, J6, J8, J13, J19, C4, C5]
+  members: ["Junseo Choi", "Dongpin Kim"]
+  figures:
+    - src: assets/img/research/disturbance-observer.png
+      caption: "Disturbance observer with frequency shaping: tracking recovered and high-frequency noise reduced"
+      caption_ko: "주파수 성형을 적용한 외란 관측기: 추종 성능을 회복하고 고주파 잡음을 줄임"
+      sheet: true
+    - src: assets/img/research/flux-weakening-results.png
+      caption: "Flux-weakening control: 2.5 ms rise time and 13.5% less energy consumed"
+      caption_ko: "약자속 제어: 상승 시간 2.5 ms, 에너지 소비 13.5% 감소"
+      sheet: true
+    - src: assets/img/research/flux-weakening-model.png
+      caption: "PMSM system model and flux-weakening controller"
+      caption_ko: "PMSM 시스템 모델과 약자속 제어기"
+      sheet: true
+
+- slug: nvh
+  title: "NVH & Anti-Jerk Control"
+  title_ko: "NVH 및 안티저크 제어"
+  short: "Harmonic torque ripple compensation and driveline anti-jerk control that make electric powertrains quieter and smoother without extra sensors."
+  short_ko: "고조파 토크 리플 보상과 구동계 안티저크 제어로, 센서를 추가하지 않고 전동 파워트레인을 더 조용하고 부드럽게 만듭니다."
+  keywords: ["Torque ripple", "6th/12th harmonic", "Driveline oscillation", "Speed estimation", "Active damping"]
+  keywords_ko: ["토크 리플", "6차/12차 고조파", "구동계 진동", "속도 추정", "능동 감쇠"]
+  lead: "An electric powertrain has no engine noise to hide behind. Torque ripple from the motor and oscillation from the driveline become the dominant sound and feel, and both can be removed in software."
+  lead_ko: "전동 파워트레인에는 소음을 가려 줄 엔진이 없습니다. 모터의 토크 리플과 구동계의 진동이 소리와 승차감을 좌우하며, 둘 다 소프트웨어로 줄일 수 있습니다."
+  body: |
+    <p>Electromagnetic torque ripple at multiples of the electrical frequency excites gear and mount resonances; tip-in and tip-out on a low-damped driveline produce the jerk a driver feels. We address both inside the motor controller rather than with added hardware.</p>
+    <h3>Harmonic disturbance compensation</h3>
+    <p>We decompose the periodic disturbance at 6ω<sub>e</sub> and 12ω<sub>e</sub> into components a resonant observer can track, and inject the compensating current with proven convergence. The method needs only the existing current and position sensors.</p>
+    <h3>Speed and acceleration estimation</h3>
+    <p>Anti-jerk and active damping need clean speed and acceleration signals from a coarse encoder. Our pole-zero cancellation filters, order-reduction estimators and LPF-based adaptive observers deliver them without a plant model, so the same code runs on motors we have never characterized.</p>
+    <h3>Energy-shaping speed control</h3>
+    <p>For speed loops we use energy-shaping controllers with time-varying damping injection, which keep the driveline critically damped across load changes.</p>
+  body_ko: |
+    <p>전기 주파수의 배수로 나타나는 전자기 토크 리플은 기어와 마운트의 공진을 일으킵니다. 감쇠가 작은 구동계에서 가속 페달을 밟거나 떼면 운전자가 느끼는 저크가 생깁니다. 우리는 하드웨어를 더하는 대신 모터 제어기 안에서 두 문제를 해결합니다.</p>
+    <h3>고조파 외란 보상</h3>
+    <p>6ω<sub>e</sub>와 12ω<sub>e</sub>의 주기적 외란을 공진 관측기가 추종할 수 있는 성분으로 나누고, 수렴성이 증명된 방법으로 보상 전류를 주입합니다. 기존의 전류 센서와 위치 센서만 있으면 됩니다.</p>
+    <h3>속도와 가속도 추정</h3>
+    <p>안티저크 제어와 능동 감쇠에는 저분해능 엔코더로부터 얻은 깨끗한 속도와 가속도 신호가 필요합니다. 극점-영점 상쇄 필터, 차수 저감 추정기, 저역통과필터 기반 적응 관측기는 플랜트 모델 없이 이 신호를 제공하므로, 특성을 모르는 모터에도 같은 코드를 쓸 수 있습니다.</p>
+    <h3>에너지 성형 속도 제어</h3>
+    <p>속도 루프에는 시변 감쇠 주입을 결합한 에너지 성형 제어기를 사용해, 부하가 바뀌어도 구동계가 임계 감쇠를 유지하게 합니다.</p>
+  pubs: [J27, J22, J20, J16, J12, J7, J3, D1, D7]
+  members: ["Hanbyel Sung"]
+  figures:
+    - src: assets/img/research/gear-shift.png
+      caption: "Gear shift impact control: HILS synchronization test and rear wheel impact test"
+      caption_ko: "변속 충격 제어: HILS 동기화 시험과 후륜 충격 시험"
+      sheet: true
+
+- slug: heating
+  title: "Battery Pulse Heating"
+  title_ko: "배터리 펄스 히팅"
+  short: "Heating EV batteries from the inside using the inverter and motor already on board: PWM-less d-axis current pulses that warm cells at low temperature without a PTC heater."
+  short_ko: "차량에 이미 있는 인버터와 모터로 전기차 배터리를 내부에서 가열합니다. PTC 히터 없이 PWM-less d축 전류 펄스로 저온의 셀을 데웁니다."
+  keywords: ["d-axis pulse", "PTC-less", "Internal heating", "Inverter reuse"]
+  keywords_ko: ["d축 펄스", "PTC-less", "내부 가열", "인버터 재활용"]
+  lead: "A cold battery cannot charge fast or deliver full power. Instead of a resistive heater, we run alternating current through the cells using the traction inverter and the motor windings as the load, warming the battery from the inside with no extra parts."
+  lead_ko: "차가운 배터리는 급속 충전도, 최대 출력도 어렵습니다. 저항 히터 대신 구동 인버터를 쓰고 모터 권선을 부하로 삼아 셀에 교류 전류를 흘리면, 추가 부품 없이 배터리를 내부에서 데울 수 있습니다."
+  body: |
+    <p>Below about 0 °C, lithium plating limits charging and internal resistance cuts available power. Conventional PTC heaters warm the pack from the outside, slowly and at a cost in mass, wiring and energy. Internal pulse heating instead drives a high-frequency AC current through the cells so that their own internal resistance generates heat uniformly.</p>
+    <h3>PWM-less d-axis pulse heating</h3>
+    <p>Our method commands the pulse on the d-axis of the stationary motor, so no torque is produced, and shapes the inverter switching so that the heating current needs no separate PWM carrier. The motor inductance becomes the energy-storage element of a built-in heater.</p>
+    <h3>Control and safety</h3>
+    <p>Pulse amplitude and frequency are controlled against cell voltage limits and inverter thermal limits, with the same observer-based current control used in our traction work. Experiments are captured on high-channel-count recorders and analyzed in a MATLAB pipeline developed in the lab.</p>
+    <h3>Applications</h3>
+    <p>The approach targets EV traction packs, where PTC-less heating is especially attractive at low temperature.</p>
+  body_ko: |
+    <p>약 0 °C 아래에서는 리튬 석출 때문에 충전이 제한되고, 내부 저항이 커져 출력이 줄어듭니다. 기존 PTC 히터는 배터리 팩을 바깥에서 천천히 데우며, 무게와 배선, 에너지가 더 듭니다. 내부 펄스 히팅은 셀에 고주파 교류 전류를 흘려 셀 자체의 내부 저항으로 열을 고르게 발생시킵니다.</p>
+    <h3>PWM-less d축 펄스 히팅</h3>
+    <p>정지한 모터의 d축에 펄스를 인가하므로 토크가 발생하지 않습니다. 또한 가열 전류에 별도의 PWM 반송파가 필요 없도록 인버터 스위칭을 설계합니다. 모터 인덕턴스가 내장형 히터의 에너지 저장 요소가 됩니다.</p>
+    <h3>제어와 안전</h3>
+    <p>견인 모터 연구에서 쓰는 관측기 기반 전류 제어를 그대로 적용해, 셀 전압 한계와 인버터 열 한계 안에서 펄스의 크기와 주파수를 제어합니다. 실험 데이터는 다채널 기록계로 수집하고, 연구실에서 개발한 MATLAB 프로그램으로 분석합니다.</p>
+    <h3>응용</h3>
+    <p>저온에서 PTC-less 가열의 장점이 특히 큰 전기차 구동용 배터리 팩을 대상으로 합니다.</p>
+  members: ["Dongpin Kim", "Junseo Choi"]
+
+- slug: sensorless
+  title: "Sensorless & Low-Cost Drives"
+  title_ko: "센서리스 및 저비용 구동"
+  short: "Position-sensorless FOC, single-shunt current reconstruction and motor diagnosis for cost-constrained drives such as eCompressors and auxiliary motors."
+  short_ko: "전동 압축기와 보조 모터처럼 비용 제약이 큰 구동 시스템을 위한 위치 센서리스 FOC, 1-션트 전류 재구성, 모터 진단 기술입니다."
+  keywords: ["Sensorless FOC", "1-shunt", "Fault diagnosis", "eCompressor", "Observer"]
+  keywords_ko: ["센서리스 FOC", "1-션트", "고장 진단", "전동 압축기", "관측기"]
+  lead: "Every sensor removed from a drive is cost, wiring and a failure mode removed. We design drives that estimate what they no longer measure and detect when what remains has failed."
+  lead_ko: "구동 시스템에서 센서를 하나 없애면 비용과 배선, 고장 요인도 하나씩 줄어듭니다. 더 이상 측정하지 않는 값을 추정하고, 남은 센서의 고장을 감지하는 구동 시스템을 설계합니다."
+  body: |
+    <p>Auxiliary motors in an EV, from the electric compressor to pumps and fans, are built to a cost. Sensorless field-oriented control removes the position sensor; single-shunt current reconstruction removes two of three current sensors. Both push the control problem into estimation.</p>
+    <h3>Single-shunt current reconstruction</h3>
+    <p>We reconstruct all three phase currents from one DC-link shunt by sampling at the right instants within the PWM period and compensating the sectors where the measurement window is too short, keeping harmonic distortion low across the modulation range.</p>
+    <h3>Sensorless FOC</h3>
+    <p>Back-EMF and high-frequency-injection observers estimate rotor position from the reconstructed currents, with a disturbance-observer current loop that tolerates the estimation error.</p>
+    <h3>Diagnosis</h3>
+    <p>Robust state observers also detect current and position sensor faults in sensored drives, allowing graceful degradation to sensorless operation.</p>
+  body_ko: |
+    <p>전동 압축기부터 펌프와 팬까지, 전기차의 보조 모터는 비용이 중요합니다. 센서리스 벡터 제어는 위치 센서를 없애고, 1-션트 전류 재구성은 전류 센서 세 개 중 두 개를 없앱니다. 두 기술 모두 제어 문제를 추정 문제로 바꿉니다.</p>
+    <h3>1-션트 전류 재구성</h3>
+    <p>PWM 주기 안의 적절한 순간에 DC 링크 션트 하나를 샘플링해 3상 전류를 모두 재구성합니다. 측정 구간이 너무 짧은 영역은 보상해, 전체 변조 범위에서 고조파 왜곡을 낮게 유지합니다.</p>
+    <h3>센서리스 FOC</h3>
+    <p>역기전력 관측기와 고주파 주입 관측기가 재구성한 전류로부터 회전자 위치를 추정하고, 외란 관측기 기반 전류 루프가 추정 오차를 견딥니다.</p>
+    <h3>진단</h3>
+    <p>강인 상태 관측기는 센서가 있는 구동 시스템에서 전류 센서와 위치 센서의 고장도 감지합니다. 고장이 나도 센서리스 운전으로 안전하게 전환할 수 있습니다.</p>
+  pubs: [J9, J4, J6, J11, D2]
+  members: ["Hanbyel Sung", "Jungyeon Lee"]
+
+- slug: pcs
+  title: "Power Conditioning & Wireless Charging"
+  title_ko: "전력변환 및 무선충전"
+  short: "Bidirectional PCS control and coil alignment for 50 kW-class DD wireless charging, extending the lab's drive-control methods to grid-side converters."
+  short_ko: "양방향 PCS 제어와 50 kW급 DD 무선충전 코일 정렬 연구로, 연구실의 모터 구동 제어 기법을 계통 측 컨버터까지 확장합니다."
+  keywords: ["PCS", "AC/DC", "DC/DC", "UPS", "Wireless charging", "DD coil"]
+  keywords_ko: ["PCS", "AC/DC", "DC/DC", "UPS", "무선충전", "DD 코일"]
+  lead: "The same observer-based thinking that controls a motor controls a converter. We apply it to AC/DC and DC/DC stages, UPS inverters and wireless charging pads."
+  lead_ko: "모터를 제어하는 관측기 기반 접근은 컨버터에도 통합니다. 이를 AC/DC 및 DC/DC 변환단, UPS 인버터, 무선충전 패드에 적용합니다."
+  body: |
+    <p>Power conditioning systems sit between the grid, the battery and the load. Their output voltage must track references through load steps and parameter changes in the filter, with as few sensors as possible.</p>
+    <h3>Output voltage regulation</h3>
+    <p>Our multi-loop proportional-type feedback with a disturbance observer regulates three-phase AC/DC converters without integral windup; active damping injection with a dynamic current cut-off frequency stabilizes DC/DC buck converters; and a current-sensorless pole-zero cancellation scheme controls three-phase UPS inverters.</p>
+    <h3>Model-free observers</h3>
+    <p>For DC/DC converters we developed an intelligent inner-loop output-feedback system with a model-free observer, so one design serves converters with different inductors and capacitors.</p>
+    <h3>Wireless charging</h3>
+    <p>Current M.S. work studies coil alignment for 50 kW-class DD and orthogonal-DD wireless charging pads, where misalignment detection and control decide the delivered power.</p>
+  body_ko: |
+    <p>전력변환장치(PCS)는 계통과 배터리, 부하 사이에 있습니다. 부하가 급변하고 필터 파라미터가 달라져도, 가능한 한 적은 센서로 출력 전압이 지령을 추종해야 합니다.</p>
+    <h3>출력 전압 제어</h3>
+    <p>외란 관측기를 결합한 다중루프 비례형 피드백은 적분기 와인드업 없이 3상 AC/DC 컨버터의 전압을 제어합니다. 동적 전류 차단 주파수를 이용한 능동 감쇠 주입은 DC/DC 벅 컨버터를 안정화하고, 전류 센서리스 극점-영점 상쇄 기법은 3상 UPS 인버터를 제어합니다.</p>
+    <h3>모델 프리 관측기</h3>
+    <p>DC/DC 컨버터를 위해 모델 프리 관측기를 쓰는 지능형 내부 루프 출력 피드백 시스템을 개발했습니다. 인덕터와 커패시터가 다른 컨버터에도 하나의 설계를 쓸 수 있습니다.</p>
+    <h3>무선충전</h3>
+    <p>현재 석사과정 연구로 50 kW급 DD 및 직교 DD 무선충전 패드의 코일 정렬을 다루고 있습니다. 정렬 오차를 감지하고 제어하는 성능이 전달 전력을 결정합니다.</p>
+  pubs: [J28, J24, J17, J15, J14, J5]
+  members: ["Dongpin Kim", "Jaehyeong Park"]
+  figures:
+    - src: assets/img/research/evlab-power.jpg
+      caption: "Power supply and measurement equipment in the EV LAB"
+      caption_ko: "EV LAB의 전원 및 계측 장비"
+
+- slug: autonomy
+  title: "Autonomous Mobility Systems"
+  title_ko: "자율 모빌리티 시스템"
+  short: "Autonomous driving and motion control for robots operating indoors, outdoors and on rough terrain, built on the same model-based control stack."
+  short_ko: "실내외와 험지에서 움직이는 로봇의 자율주행과 운동 제어. 같은 모델 기반 제어 기술을 바탕으로 합니다."
+  keywords: ["Trajectory tracking", "Two-wheeled vehicle", "Quadcopter", "Field robot", "Vehicle dynamics"]
+  keywords_ko: ["궤적 추종", "이륜 차량", "쿼드콥터", "필드 로봇", "차량 동역학"]
+  lead: "A robot on rough ground is a control problem first. We design trajectory-tracking controllers that keep their performance when the terrain, load and actuators differ from the model."
+  lead_ko: "험지 로봇은 무엇보다 제어 문제입니다. 지형과 부하, 구동기가 모델과 달라도 성능을 유지하는 궤적 추종 제어기를 설계합니다."
+  body: |
+    <p>Our autonomous mobility work spans two-wheeled vehicles, quadcopters, a MAGLEV current loop and a weeding robot built for outdoor fields.</p>
+    <h3>Model-free trajectory tracking</h3>
+    <p>Pole-zero cancellation and observer-based designs give two-wheeled vehicles trajectory tracking with a performance recovery property, so the response to a reference stays the same when wheel friction or mass changes.</p>
+    <h3>Aerial and positioning systems</h3>
+    <p>Output-feedback critical-damping double-integral angular velocity control with a model-free observer handles quadcopter attitude; the same observer family controls a ball-beam system without velocity or current feedback.</p>
+    <h3>Field robots</h3>
+    <p>With a regional ICROS collaboration we designed and drove an autonomous weeding robot, integrating motor drives, localization and path tracking on uneven ground.</p>
+  body_ko: |
+    <p>이륜 차량과 쿼드콥터, 자기부상 전류 루프, 그리고 야외용 제초로봇까지 자율 모빌리티 전반을 연구합니다.</p>
+    <h3>모델 프리 궤적 추종</h3>
+    <p>극점-영점 상쇄와 관측기 기반 설계로 이륜 차량이 성능 회복 특성을 갖고 궤적을 추종하게 합니다. 바퀴 마찰이나 질량이 바뀌어도 지령에 대한 응답이 같게 유지됩니다.</p>
+    <h3>비행체와 위치 제어 시스템</h3>
+    <p>모델 프리 관측기를 이용한 출력 피드백 임계 감쇠 이중 적분 각속도 제어로 쿼드콥터의 자세를 제어합니다. 같은 계열의 관측기로 속도와 전류 피드백 없이 볼-빔 시스템도 제어합니다.</p>
+    <h3>필드 로봇</h3>
+    <p>ICROS 지역 협력을 통해 자율주행 제초로봇을 설계하고 구동했습니다. 고르지 않은 지면에서 모터 구동, 위치 추정, 경로 추종을 통합했습니다.</p>
+  pubs: [J26, J21, J18, J23, J10, D4, D5]
+  members: ["Dongpin Kim"]
+  figures:
+    - src: assets/img/research/robot-slope.jpg
+      caption: "Field robot on a grass slope"
+      caption_ko: "풀밭 경사지를 오르는 필드 로봇"
+    - src: assets/img/research/field-station.jpg
+      caption: "Control station for an outdoor driving test"
+      caption_ko: "야외 주행 시험을 위한 관제 장비"
+    - src: assets/img/research/robots-on-field.jpg
+      caption: "Autonomous robots on an open field"
+      caption_ko: "넓은 풀밭 위의 자율주행 로봇"

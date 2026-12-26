@@ -1,68 +1,50 @@
-# EMCS Lab Website
+# EMCS Lab 홈페이지
 
-Eco-friendly Mobility Control & Systems Lab, Chungnam National University.
-정적 사이트(HTML/CSS/JS)이며 GitHub Pages로 배포합니다. `main`에 푸시하면 1–2분 내 자동 반영됩니다.
+충남대학교 기계공학부 친환경 모빌리티 제어 및 시스템 연구실(EMCS Lab) 홈페이지입니다.
+글과 목록은 `_data` 폴더의 파일만 고치면 되고, GitHub에 올리면 GitHub Pages가 자동으로 사이트를 만듭니다.
 
-## 구조
+## 영어와 한국어 화면
+
+처음 접속하면 한국어 화면이 나옵니다. 한국어 화면은 맨 위 폴더, 영어 화면은 `en` 폴더의 주소로 열립니다. 오른쪽 위의 한국어 / EN 버튼은 같은 페이지의 다른 언어 화면으로 이동합니다.
+데이터 파일에서는 영어 값 바로 아래에 `_ko`를 붙여 한국어 값을 적습니다. 예: `title`과 `title_ko`. 한국어 값이 없으면 영어 값이 나옵니다.
+페이지 본문은 `_includes/pages`에 두 언어가 함께 있고, `{% if ko %}한국어{% else %}영어{% endif %}` 모양으로 적혀 있습니다.
+
+## 내용 고치기
+
+| 고칠 내용 | 파일 |
+| --- | --- |
+| 논문, 학회, 특허 | `_data/publications.yml` |
+| 구성원, 졸업생 | `_data/members.yml` |
+| 첫 화면 소식 | `_data/news.yml` |
+| 갤러리 (맨 위 3개는 첫 화면에도 나옴) | `_data/gallery.yml` |
+| 과제 (수행 중/완료는 `status`, 맡은 역할은 `role`로 구분. 공개 저장소이므로 비공개 과제는 적지 않음) | `_data/projects.yml` |
+| 연구 분야 | `_data/research.yml` |
+| 강의 | `_data/lectures.yml` |
+| 지원 안내 | `_includes/pages/home.html`의 `join` 부분 |
+| 교수님 소개 | `_includes/pages/team.html` |
+| 연락처 | `_layouts/default.html` |
+| 소식, 갤러리 분류의 번역 | `_data/labels.yml` |
+| 디자인 고르기 (블랙 또는 흰색과 파란색) | `_config.yml`의 `look` (`dark` 또는 `light`) |
+| 색, 글꼴, 간격 | `assets/css/style.css` |
+
+GitHub 웹에서 파일을 열고 연필 아이콘을 눌러 고친 뒤 Commit 하면 1~2분 안에 반영됩니다.
+사진은 `assets/img/team` 또는 `assets/img/gallery`에 올리고, 데이터 파일에 그 경로를 적습니다.
+사진은 긴 변 1600px 이하의 JPG를 권장합니다.
+
+첫 화면의 논문, 특허, 졸업생 수는 데이터 파일에서 자동으로 셉니다.
+
+**연구 분야 추가**: `_data/research.yml`에 항목을 추가하고, `research/torque.html`과 `en/research/torque.html`을 각각 `<slug>.html`로 복사해 맨 위의 title, slug, description을 고칩니다.
+
+## 공개
+
+`main` 브랜치에 반영하면 GitHub Pages가 https://emcs-lab.github.io/ 를 자동으로 다시 만듭니다.
+설정은 저장소의 Settings > Pages에서 Source가 **Deploy from a branch**, Branch가 **main / (root)** 이면 됩니다.
+
+## 내 컴퓨터에서 미리 보기
+
+Ruby가 있으면 아래처럼 실행하고 http://localhost:4000 을 엽니다.
 
 ```
-index.html               홈 (News · Research 요약 · Team · 최근 논문 · Join · Lectures)
-research/index.html      연구 분야 개요
-research/<slug>.html     연구 분야 상세 (torque, nvh, heating, sensorless, pcs, autonomy)
-publications/index.html  전체 논문·특허 목록
-data/publications.js     ★ 논문·특허 데이터 (여기만 고치면 홈/논문 페이지에 모두 반영)
-data/research.js         ★ 연구 분야 데이터 (제목, 소개, 본문, 키워드, 관련 논문, 멤버)
-assets/style.css         스타일
-assets/site.js           공통 스크립트 (렌더링, 히어로 파형, 복사 버튼)
-assets/images/           사진·그림 (직접 추가)
+bundle install
+bundle exec jekyll serve
 ```
-
-## 자주 하는 수정
-
-**논문 추가** — `data/publications.js`의 해당 배열(J, IC, DC, PT) **맨 위**에 한 줄 추가:
-```js
-['J29',2026,'Kim, D., Sung, H., & Kim, Y.*','Paper title','IEEE Transactions on ...'],
-```
-키(`J29`)는 고유하면 되고, 연구 분야 페이지의 "Related publications"에서 이 키로 참조합니다.
-심사중 논문은 `JREVIEW` 배열에, 6번째 칸에 `'under review'`를 적습니다.
-`publications/index.html` 상단 탭의 숫자(`<small>28</small>`)와 `pubstats`는 수동으로 맞춰 주세요.
-
-**멤버 추가/졸업** — `index.html`의 `<section id="team">`에서 해당 블록을 복사해 수정합니다.
-사진은 `assets/images/`에 넣고 `<div class="photo">photo</div>`를
-`<img class="photo" src="assets/images/name.jpg" alt="Name">`로 바꿉니다.
-
-**뉴스** — `index.html`의 `<section id="news">`에 `<li>`를 추가합니다 (최신이 위).
-
-**연구 분야 추가** — `data/research.js`의 `RESEARCH` 배열에 항목을 추가하고,
-`research/torque.html`을 복사해 `research/<새slug>.html`로 저장한 뒤
-`<body data-research="torque">`의 값을 새 slug로 바꿉니다.
-
-## 로컬에서 확인
-
-브라우저에서 `index.html`을 바로 열어도 되고, 또는:
-```
-python3 -m http.server 8000   # 후 http://localhost:8000
-```
-
-## 배포 (최초 1회)
-
-1. GitHub에서 저장소를 만듭니다. 사용자/조직 이름이 `emcslab`이면 저장소 이름을 `emcslab.github.io`로 하면 `https://emcslab.github.io/`가 주소가 됩니다.
-   (다른 이름이면 `https://<계정>.github.io/<저장소>/`가 됩니다. 링크는 모두 상대경로라 둘 다 동작합니다.)
-2. 이 폴더의 내용을 올립니다:
-   ```
-   git init
-   git add .
-   git commit -m "EMCS Lab website"
-   git branch -M main
-   git remote add origin https://github.com/<계정>/<저장소>.git
-   git push -u origin main
-   ```
-3. 저장소 **Settings → Pages → Build and deployment → Source: "Deploy from a branch"**, Branch: `main` / `/ (root)` 선택 후 Save.
-4. 1–2분 뒤 표시되는 주소로 접속합니다.
-
-이후에는 파일을 고치고 `git add . && git commit -m "..." && git push` 하면 자동으로 갱신됩니다.
-
-## 학교 도메인 연결 (선택)
-
-`emcslab.cnu.ac.kr` 같은 주소를 쓰려면 정보화본부에 CNAME 레코드(`<계정>.github.io` 로 향하도록)를 신청하고,
-Settings → Pages → Custom domain에 그 주소를 입력합니다. 저장소 루트에 `CNAME` 파일이 자동 생성됩니다.
