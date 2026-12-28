@@ -3,6 +3,7 @@
 # key: 겹치지 않는 이름. research.yml의 관련 논문에서 씁니다.
 # 국내 학회와 특허는 venue_ko(한국어)와 venue(영어)를 함께 적습니다. 제목과 저자는 원래 언어 그대로 둡니다.
 # title_en: 한국어 논문의 영어 제목. 영어 화면에서는 title 대신 나옵니다. (선택)
+# authors: 연구실 구성원과 졸업생의 이름은 <b>이름</b>으로 감쌉니다.
 # note: "Under review", 수상 내역 등을 배지로 표시합니다. (선택)
 
 - type: "journal"
@@ -27,7 +28,7 @@
   key: J28
   num: "28"
   year: 2025
-  authors: "Lee, H., Kim, D., Park, H. C., Kim, S. K., & <b>Kim, Y.*</b>"
+  authors: "Lee, H., <b>Kim, D.</b>, Park, H. C., Kim, S. K., & <b>Kim, Y.*</b>"
   title: "Disturbance observer based multiloop proportional feedback system for output voltage regulation in three phase AC to DC converters"
   venue: "Scientific Reports, 15(1), 42605"
 
@@ -67,7 +68,7 @@
   key: J23
   num: "23"
   year: 2024
-  authors: "Park, J. K., Kim, D., Kim, S. K., & <b>Kim, Y.*</b>"
+  authors: "Park, J. K., <b>Kim, D.</b>, Kim, S. K., & <b>Kim, Y.*</b>"
   title: "Order Reduction Adaptive Current Tracking Control with Proportional-Integral-Type Filter for MAGLEV Applications"
   venue: "Machines"
   note: "Under review"
@@ -124,7 +125,7 @@
   key: J16
   num: "16"
   year: 2023
-  authors: "<b>Kim, Y.</b>, Ye, H., Lim, S., & Kim, S. K.*"
+  authors: "<b>Kim, Y.</b>, <b>Ye, H.</b>, Lim, S., & Kim, S. K.*"
   title: "Observer-Based Nonlinear Proportional–Integral–Integral Speed Control for Servo Drive Applications via Order Reduction Technique"
   venue: "Actuators"
 
@@ -260,7 +261,7 @@
   key: C6
   num: "16"
   year: 2026
-  authors: "Kim, D., Park, J. H., Lee, Y., You, W., Jeon, Y., Park, K. B., & <b>Kim, Y.</b>"
+  authors: "<b>Kim, D.</b>, <b>Park, J. H.</b>, Lee, Y., You, W., Jeon, Y., Park, K. B., & <b>Kim, Y.</b>"
   title: "Equivalent-LC-Prior 13-State Grid-Following Digital Twin for 220kW BESS-PCS: Identification, Stability, and Replay Validation from SCADA Logs"
   venue: "26th International Conference on Control, Automation and Systems (ICCAS), Sapporo, Japan"
 
@@ -388,7 +389,7 @@
   key: D10
   num: "25"
   year: 2026
-  authors: "박재형, 김동빈, <b>김용훈</b>"
+  authors: "<b>박재형</b>, <b>김동빈</b>, <b>김용훈</b>"
   title: "220 kW BESS-PCS 계통추종 인버터의 14차 디지털 트윈: 등가 LC 식별, 제어 계수 보정 및 내부 변수 검증"
   title_en: "14-State Grid-Following Digital Twin of a 220 kW BESS-PCS: Equivalent-LC Identification, Controller Calibration, and Internal-Variable Validation"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
@@ -398,7 +399,7 @@
   key: D11
   num: "24"
   year: 2026
-  authors: "이중연, 성한별, 박동현, <b>김용훈</b>"
+  authors: "<b>이중연</b>, <b>성한별</b>, <b>박동현</b>, <b>김용훈</b>"
   title: "맥동 부하를 갖는 전동 압축기용 IPMSM의 확장 상태 관측기 기반 센서리스 속도 제어"
   title_en: "ESO-Based Sensorless Speed Control of an IPMSM for an Electric Scroll Compressor under Pulsating Load"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
@@ -408,7 +409,7 @@
   key: D12
   num: "23"
   year: 2026
-  authors: "최준서, 김동빈, <b>김용훈</b>"
+  authors: "<b>최준서</b>, <b>김동빈</b>, <b>김용훈</b>"
   title: "휠 속도 추정 필터의 온라인 학습을 이용한 전기자동차 능동감쇠 제어의 시뮬레이션 검증"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
   venue_ko: "2026년 ICROS 대전·충청지부 학술발표회"
@@ -417,7 +418,7 @@
   key: D13
   num: "22"
   year: 2026
-  authors: "성한별, 이중연, 박동현, <b>김용훈</b>"
+  authors: "<b>성한별</b>, <b>이중연</b>, <b>박동현</b>, <b>김용훈</b>"
   title: "센서리스 IPMSM의 PLL 주파수 스케줄링을 위한 리플 감쇠 및 추종오차 해석"
   title_en: "Analysis of Ripple Attenuation and Tracking Error for PLL Frequency Scheduling in Sensorless IPMSM Drives"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
@@ -427,7 +428,7 @@
   key: D14
   num: "21"
   year: 2026
-  authors: "박진수, 박민혁, 박주태, 안동률, <b>김용훈</b>"
+  authors: "<b>박진수</b>, <b>박민혁</b>, <b>박주태</b>, 안동률, <b>김용훈</b>"
   title: "휴머노이드 관절 인버터용 소형 액침 냉각 모듈의 냉각 성능 검증"
   title_en: "Cooling Performance Verification of a Compact Immersion Cooling Module for Humanoid Joint Inverters"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2026"
@@ -437,7 +438,7 @@
   key: D15
   num: "20"
   year: 2025
-  authors: "유강록, 서민규, 김동빈, 성한별, <b>김용훈</b>"
+  authors: "<b>유강록</b>, <b>서민규</b>, <b>김동빈</b>, <b>성한별</b>, <b>김용훈</b>"
   title: "전달함수 기반 휠 속도 추정을 활용한 Anti-Jerk 제어기법"
   title_en: "Transfer Function-Based Wheel Speed Estimation for Anti-Jerk Control"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2025"
@@ -448,7 +449,7 @@
   key: D16
   num: "19"
   year: 2025
-  authors: "함준식, 이현철, 최준서, <b>김용훈</b>"
+  authors: "<b>함준식</b>, <b>이현철</b>, <b>최준서</b>, <b>김용훈</b>"
   title: "LSTM 신경 상태공간 모델을 이용한 자율주행 차량의 모델 예측 제어"
   title_en: "Model Predictive Control of Autonomous Vehicle Using an LSTM Neural State-Space Model"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2025"
@@ -458,7 +459,7 @@
   key: D21
   num: "18"
   year: 2024
-  authors: "예현호, <b>김용훈</b>"
+  authors: "<b>예현호</b>, <b>김용훈</b>"
   title: "모델오차와 외란에 강인한 Linear Motor Track 시스템의 외란 관측기반 위치 제어 기법"
   venue: "Korean Hydrogen and New Energy Society 2024 Autumn Conference"
   venue_ko: "2024 한국수소및신에너지학회 추계학술대회"
@@ -467,7 +468,7 @@
   key: D1
   num: "17"
   year: 2024
-  authors: "김동빈, 서민규, 함준식, 유강록, <b>김용훈</b>"
+  authors: "<b>김동빈</b>, <b>서민규</b>, <b>함준식</b>, <b>유강록</b>, <b>김용훈</b>"
   title: "자동 파라미터 튜닝 및 외란 관측기를 적용한 EPS 모터 제어 시스템 개발 및 성능 향상 분석"
   venue: "KSPE 2024 Autumn Conference"
   venue_ko: "2024 한국정밀공학회 추계학술대회"
@@ -476,7 +477,7 @@
   key: D2
   num: "16"
   year: 2024
-  authors: "예현호, 유강록, 김현창, 김경록, 이현일, <b>김용훈</b>"
+  authors: "<b>예현호</b>, <b>유강록</b>, 김현창, 김경록, <b>이현일</b>, <b>김용훈</b>"
   title: "모델오차와 외란에 강인한 Linear Motor Track 시스템의 외란 관측 기반 위치 제어기법"
   venue: "KSPE 2024 Autumn Conference"
   venue_ko: "2024 한국정밀공학회 추계학술대회"
@@ -485,7 +486,7 @@
   key: D17
   num: "15"
   year: 2024
-  authors: "서민규, 김동빈, <b>김용훈</b>"
+  authors: "<b>서민규</b>, <b>김동빈</b>, <b>김용훈</b>"
   title: "외란 관측기를 적용한 EPS 모터 제어 시스템 개발 및 성능 향상 분석"
   title_en: "Development and Performance Enhancement Analysis of an EPS Motor Control System with a Disturbance Observer"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2024"
@@ -495,7 +496,7 @@
   key: D18
   num: "14"
   year: 2024
-  authors: "이현일, 함준식, <b>김용훈</b>"
+  authors: "<b>이현일</b>, <b>함준식</b>, <b>김용훈</b>"
   title: "모델 예측 제어와 포텐셜 필드 기반의 자율주행 긴급 충돌 회피"
   title_en: "Emergency Collision Avoidance in Autonomous Driving Based on Model Predictive Control and Potential Field"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2024"
@@ -505,7 +506,7 @@
   key: D19
   num: "13"
   year: 2024
-  authors: "신가은, 이진이, <b>김용훈</b>, 박종원"
+  authors: "<b>신가은</b>, 이진이, <b>김용훈</b>, 박종원"
   title: "모바일 유압 매니퓰레이터의 효율적 제어를 위한 유량 추정"
   title_en: "Flow Rate Estimation of Mobile Hydraulic Manipulator"
   venue: "ICROS Daejeon-Chungcheong Branch Conference 2024"
@@ -515,7 +516,7 @@
   key: D3
   num: "12"
   year: 2024
-  authors: "남기현, 임성준, 김경수, <b>김용훈</b>"
+  authors: "<b>남기현</b>, 임성준, 김경수, <b>김용훈</b>"
   title: "Electric Power Steering 시스템의 토크 추종 방법 및 시뮬레이터"
   venue: "KSAE 2024 Spring Conference"
   venue_ko: "2024 한국자동차공학회 춘계학술대회"
@@ -524,7 +525,7 @@
   key: D4
   num: "11"
   year: 2024
-  authors: "이현일, 예현호, 이현철, 성한별, 오상윤, <b>김용훈</b>"
+  authors: "<b>이현일</b>, <b>예현호</b>, <b>이현철</b>, <b>성한별</b>, 오상윤, <b>김용훈</b>"
   title: "자율주행 제초로봇 시스템의 설계 및 구동"
   venue: "19th Korea Robotics Society Annual Conference (KRoC 2024)"
   venue_ko: "2024년 제19회 한국로봇종합학술대회"
@@ -533,7 +534,7 @@
   key: D22
   num: "10"
   year: 2024
-  authors: "오상윤, 이현철, 성한별, 이현일, 예현호, <b>김용훈</b>, 김경수"
+  authors: "오상윤, <b>이현철</b>, <b>성한별</b>, <b>이현일</b>, <b>예현호</b>, <b>김용훈</b>, 김경수"
   title: "자율주행 제초로봇 주행제어기의 설계 및 분석"
   title_en: "Design and Analysis of Controller for Autonomous Weeding Robot"
   venue: "19th Korea Robotics Society Annual Conference (KRoC 2024)"
@@ -543,7 +544,7 @@
   key: D23
   num: "9"
   year: 2023
-  authors: "오상윤, 이현철, 김경수, <b>김용훈</b>"
+  authors: "오상윤, <b>이현철</b>, 김경수, <b>김용훈</b>"
   title: "자율주행기술 적용 예초로봇의 설계 및 제어"
   title_en: "Design and Control of Weeding Robot with Autonomous Driving Technology"
   venue: "KSME Dynamics and Control Division 2023 Spring Conference"
@@ -563,7 +564,7 @@
   key: D5
   num: "7"
   year: 2022
-  authors: "이현철, 오상윤, 이현일, 예현호, 김경수, <b>김용훈</b>"
+  authors: "<b>이현철</b>, 오상윤, <b>이현일</b>, <b>예현호</b>, 김경수, <b>김용훈</b>"
   title: "자율주행기술 적용 제초로봇"
   venue: "ICROS Daejeon-Chungcheong Branch Joint Conference 2022"
   venue_ko: "2022년 ICROS 대전충청지부 공동학술대회"
