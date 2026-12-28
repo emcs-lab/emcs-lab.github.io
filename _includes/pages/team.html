@@ -25,7 +25,7 @@
 {% if ko %}{% assign groups = "phd:박사과정,ms:석사과정,undergrad:학부연구생,alumni:졸업생,staff:행정" | split: "," %}{% else %}{% assign groups = "phd:Ph.D. students,ms:Master's students,undergrad:Undergraduate students,alumni:Alumni,staff:Administrative staff" | split: "," %}{% endif %}
 {% for g in groups %}{% assign kv = g | split: ":" %}{% assign ms = site.data.members | where: "group", kv[0] %}{% if ms.size > 0 %}
 <section class="wrap crew {{ kv[0] }}">
-  <h2>{{ kv[1] }}</h2>
+  <h2>{{ kv[1] }}{% if kv[0] == "undergrad" %}<img class="plug" src="{{ a }}assets/img/logo/plug-{{ site.look }}.svg" alt="" width="58" height="64" loading="lazy">{% endif %}</h2>
   <ul>
   {% for m in ms %}
     <li>{% if m.photo %}<img src="{{ a }}{{ m.photo }}" alt="{% if m.illustrated %}{% if ko %}인물 그림{% else %}Illustrated portrait{% endif %}{% elsif ko %}{{ m.name_ko }}{% else %}{{ m.name }}{% endif %}" loading="lazy">{% else %}<span class="ph" aria-hidden="true">{{ m.name | slice: 0 }}</span>{% endif %}
