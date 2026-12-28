@@ -1,4 +1,4 @@
-{% include lang.html %}{% assign b = a %}{% assign ko_path = page.path %}{% assign other = "en/" | append: page.path %}{% unless ko %}{% assign b = a | append: "en/" %}{% assign ko_path = page.path | remove_first: "en/" %}{% assign other = ko_path %}{% endunless %}{% assign logo = "logo-light.svg" %}{% if site.look == "dark" %}{% assign logo = "favicon.svg" %}{% endif %}
+{% include lang.html %}{% assign b = a %}{% assign ko_path = page.path %}{% assign other = "en/" | append: page.path %}{% unless ko %}{% assign b = a | append: "en/" %}{% assign ko_path = page.path | remove_first: "en/" %}{% assign other = ko_path %}{% endunless %}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}" data-look="{{ site.look }}">
 <head>
@@ -8,10 +8,16 @@
 <meta name="description" content="{{ page.description }}">
 <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{% if ko %}EMCS 연구실{% else %}{{ site.title }}{% endif %}">
 <meta property="og:description" content="{{ page.description }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ site.url }}/assets/img/logo/share-{{ site.look }}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{% if site.look == "dark" %}#07141a{% else %}#ffffff{% endif %}">
 <link rel="alternate" hreflang="en" href="{{ site.url }}/en/{{ ko_path }}">
 <link rel="alternate" hreflang="ko" href="{{ site.url }}/{{ ko_path }}">
-<link rel="icon" href="{{ a }}assets/img/{{ logo }}" type="image/svg+xml">
+<link rel="icon" href="{{ a }}assets/img/logo/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ a }}assets/img/logo/icon-180.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="{{ a }}assets/css/style.css">
@@ -20,7 +26,7 @@
 <a class="skip" href="#main">{% if ko %}본문으로 건너뛰기{% else %}Skip to content{% endif %}</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="{{ b }}index.html"><img src="{{ a }}assets/img/{{ logo }}" alt="" width="34" height="34"><span><b>EMCS Lab</b><small>{% if ko %}충남대학교 기계공학부{% else %}Chungnam National University{% endif %}</small></span></a>
+    <a class="brand" href="{{ b }}index.html"><img src="{{ a }}assets/img/logo/emcs-{{ site.look }}.svg" alt="EMCS Lab" width="147" height="24"><small>{% if ko %}충남대학교 기계공학부{% else %}Chungnam National University{% endif %}</small></a>
     <a class="lang" href="{{ a }}{{ other }}" lang="{% if ko %}en{% else %}ko{% endif %}" hreflang="{% if ko %}en{% else %}ko{% endif %}" aria-label="{% if ko %}View in English{% else %}한국어로 보기{% endif %}"><span{% if ko %} class="on"{% endif %}>한국어</span><span{% unless ko %} class="on"{% endunless %}>EN</span></a>
     <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="{% if ko %}메뉴{% else %}Menu{% endif %}"><i></i><i></i></button>
     <nav id="nav" aria-label="{% if ko %}주 메뉴{% else %}Main{% endif %}">
@@ -40,6 +46,7 @@
 <footer id="contact">
   <div class="wrap foot">
     <div>
+      <img class="mark" src="{{ a }}assets/img/logo/emcs-{% if site.look == "dark" %}dark{% else %}white{% endif %}.svg" alt="EMCS" width="221" height="36" loading="lazy">
       <h2>{% if ko %}연락처{% else %}Contact{% endif %}</h2>
       <p>{% if ko %}친환경 모빌리티 제어 및 시스템 연구실<br>충남대학교 기계공학부{% else %}Eco-friendly Mobility Control and Systems Laboratory<br>School of Mechanical Engineering, Chungnam National University{% endif %}</p>
       <p class="links"><a href="https://me.cnu.ac.kr">{% if ko %}충남대학교 기계공학부{% else %}CNU Mechanical Engineering{% endif %}</a><a href="https://www.cnu.ac.kr">{% if ko %}충남대학교{% else %}Chungnam National University{% endif %}</a></p>

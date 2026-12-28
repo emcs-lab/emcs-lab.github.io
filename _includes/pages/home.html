@@ -1,6 +1,7 @@
 {% include lang.html %}<section class="hero">
   <div class="wrap">
     <div class="say">
+      <img class="mark" src="{{ a }}assets/img/logo/emcs-{{ site.look }}.svg" alt="EMCS" width="442" height="72">
       <h1>{% if ko %}모터의 토크에서<br>차량의 움직임까지{% else %}From motor torque to vehicle motion{% endif %}</h1>
       <p class="lead">{% if ko %}전기차와 로봇이 더 정밀하고 안정적으로 움직이도록 제어 기술을 연구합니다. 모터제어와 강인제어를 바탕으로 진동제어, 전력전자제어, 자율주행까지 폭넓게 다룹니다.{% else %}We study control that makes electric vehicles and robots move precisely and reliably. Building on motor control and robust control, our work spans vibration control, power electronics control and autonomous driving.{% endif %}</p>
       <p class="ko">{% if ko %}친환경 모빌리티 제어 및 시스템 연구실, 충남대학교 기계공학부{% else %}Eco-friendly Mobility Control and Systems Lab<br>School of Mechanical Engineering, Chungnam National University{% endif %}</p>
@@ -71,7 +72,7 @@
 
 <section class="join" id="join">
   <div class="wrap">
-    <h2>{% if ko %}차세대 전기차와 로봇의 구동 기술을 함께 만들어 갈 분을 찾습니다{% else %}Build the drives behind the next generation of EVs and robots{% endif %}</h2>
+    <div class="with-plug"><h2>{% if ko %}차세대 전기차와 로봇의 구동 기술을 함께 만들어 갈 분을 찾습니다{% else %}Build the drives behind the next generation of EVs and robots{% endif %}</h2><img class="plug-logo" src="{{ a }}assets/img/logo/plug-logo-{{ site.look }}.svg" alt="" width="250" height="96" loading="lazy"></div>
     <div class="ways">
       <div><h3>{% if ko %}학부연구생{% else %}Undergraduate researcher{% endif %}</h3><p>{% if ko %}대학원 진학을 결정하기 전에 인버터, DSP 펌웨어, 모터 시험 벤치를 직접 다뤄 보고 싶은 충남대학교 기계공학부 학생을 기다립니다.{% else %}CNU mechanical engineering students who want hands-on experience with inverters, DSP firmware and motor test benches before deciding on graduate study.{% endif %}</p></div>
       <div><h3>{% if ko %}석사 및 석박사통합과정{% else %}M.S. or integrated program{% endif %}</h3><p>{% if ko %}시뮬레이션(MATLAB/Simulink, PSIM)부터 DSP 구현, 다이나모미터 시험까지 과제 전 과정을 직접 이끕니다. 산업체와 함께하는 과제도 많습니다.{% else %}Full project ownership from simulation (MATLAB/Simulink, PSIM) to DSP implementation and dynamometer testing, often with industry partners.{% endif %}</p></div>

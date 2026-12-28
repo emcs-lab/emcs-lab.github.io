@@ -21,8 +21,10 @@ p{margin:0}ul,ol,dl,dd,figure{margin:0;padding:0;list-style:none}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:20;background:var(--go);color:var(--deep);padding:10px 16px}
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:72px}
-.brand{display:flex;gap:12px;align-items:center;text-decoration:none;line-height:1.2}
-.brand b{display:block;font:700 1.15rem/1.2 var(--head)}.brand small{color:var(--soft);font-size:.8rem;white-space:nowrap}#nav{margin-left:auto}
+.brand{display:flex;flex-direction:column;gap:6px;text-decoration:none;line-height:1.2}.brand img{height:24px;width:auto;align-self:flex-start}
+.mark{height:auto}.hero .mark{width:min(442px,82%);margin-bottom:40px}.foot .mark{margin-bottom:32px}
+.with-plug{display:flex;justify-content:space-between;align-items:center;gap:32px}.plug-logo{width:250px;height:auto;flex:none}.crew h2:has(.plug){display:flex;align-items:center;gap:14px}.crew h2 .plug{width:auto;height:58px;aspect-ratio:auto;object-fit:contain;background:none;border-radius:0;margin:0;flex:none}
+.brand small{color:var(--soft);font-size:.8rem;white-space:nowrap}#nav{margin-left:auto}
 #nav{display:flex;gap:6px;align-items:center}
 #nav a{text-decoration:none;padding:10px 14px;font-weight:500;font-size:1rem;border-radius:8px}
 #nav a:hover,#nav [aria-current]{color:var(--go)}
@@ -133,7 +135,7 @@ footer{background:var(--deep);border-top:1px solid var(--line);padding:80px 0 36
 .trio,.albums,.pair,.alumni ul{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:1fr 1fr}
 .year{grid-template-columns:minmax(0,1fr);gap:0}.year .paper:first-child{padding-top:10px}.paper{grid-template-columns:44px minmax(0,1fr)}
 .crew ul{gap:28px 16px}.tools input{width:100%}.sheet{padding:10px}.legal{flex-direction:column;align-items:flex-start}
-.head{flex-wrap:wrap}.brand small{font-size:.68rem}.brand{gap:9px}.lang{font-size:.8rem;margin-right:4px}.lang span{padding:9px 7px}}
+.head{flex-wrap:wrap}.brand small{font-size:.68rem}.brand{gap:4px}.brand img{height:19px}.plug-logo{width:150px}.with-plug{flex-direction:column;align-items:flex-start;gap:22px}.hero .mark{margin-bottom:28px}.lang{font-size:.8rem;margin-right:4px}.lang span{padding:9px 7px}}
 @media(max-width:380px){.brand small{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 

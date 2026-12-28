@@ -1,4 +1,4 @@
-{% include lang.html %}<section class="page"><div class="wrap"><h1>{% if ko %}갤러리{% else %}Gallery{% endif %}</h1><p class="lead">{% if ko %}학회와 수상, 연구실의 일상을 모았습니다.{% else %}Conferences, awards and days out with the lab.{% endif %}</p></div></section>
+{% include lang.html %}<section class="page"><div class="wrap with-plug"><div><h1>{% if ko %}갤러리{% else %}Gallery{% endif %}</h1><p class="lead">{% if ko %}학회와 수상, 연구실의 일상을 모았습니다.{% else %}Conferences, awards and days out with the lab.{% endif %}</p></div><img class="plug-logo" src="{{ a }}assets/img/logo/plug-logo-{{ site.look }}.svg" alt="" width="250" height="96"></div></section>
 <section class="wrap">
   <div class="albums">
   {% for g in site.data.gallery %}
