@@ -26,7 +26,7 @@
 <a class="skip" href="#main">{% if ko %}본문으로 건너뛰기{% else %}Skip to content{% endif %}</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="{{ b }}index.html"><img src="{{ a }}assets/img/logo/emcs-{{ site.look }}.svg" alt="EMCS Lab" width="147" height="24"><small>{% if ko %}충남대학교 기계공학부{% else %}Chungnam National University{% endif %}</small></a>
+    <a class="brand" href="{{ b }}index.html"><img src="{{ a }}assets/img/logo/emcs-{{ site.look }}.svg" alt="EMCS Lab" width="156" height="24"><small>{% if ko %}충남대학교 기계공학부{% else %}Chungnam National University{% endif %}</small></a>
     <a class="lang" href="{{ a }}{{ other }}" lang="{% if ko %}en{% else %}ko{% endif %}" hreflang="{% if ko %}en{% else %}ko{% endif %}" aria-label="{% if ko %}View in English{% else %}한국어로 보기{% endif %}"><span{% if ko %} class="on"{% endif %}>한국어</span><span{% unless ko %} class="on"{% endunless %}>EN</span></a>
     <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="{% if ko %}메뉴{% else %}Menu{% endif %}"><i></i><i></i></button>
     <nav id="nav" aria-label="{% if ko %}주 메뉴{% else %}Main{% endif %}">
@@ -46,7 +46,7 @@
 <footer id="contact">
   <div class="wrap foot">
     <div>
-      <img class="mark" src="{{ a }}assets/img/logo/emcs-{% if site.look == "dark" %}dark{% else %}white{% endif %}.svg" alt="EMCS" width="221" height="36" loading="lazy">
+      <img class="mark" src="{{ a }}assets/img/logo/emcs-{% if site.look == "dark" %}dark{% else %}white{% endif %}.svg" alt="EMCS" width="234" height="36" loading="lazy">
       <h2>{% if ko %}연락처{% else %}Contact{% endif %}</h2>
       <p>{% if ko %}친환경 모빌리티 제어 및 시스템 연구실<br>충남대학교 기계공학부{% else %}Eco-friendly Mobility Control and Systems Laboratory<br>School of Mechanical Engineering, Chungnam National University{% endif %}</p>
       <p class="links"><a href="https://me.cnu.ac.kr">{% if ko %}충남대학교 기계공학부{% else %}CNU Mechanical Engineering{% endif %}</a><a href="https://www.cnu.ac.kr">{% if ko %}충남대학교{% else %}Chungnam National University{% endif %}</a></p>

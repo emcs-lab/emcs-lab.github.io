@@ -22,7 +22,7 @@ p{margin:0}ul,ol,dl,dd,figure{margin:0;padding:0;list-style:none}
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:72px}
 .brand{display:flex;flex-direction:column;gap:6px;text-decoration:none;line-height:1.2}.brand img{height:24px;width:auto;align-self:flex-start}
-.mark{height:auto}.hero .mark{width:min(442px,82%);margin-bottom:40px}.foot .mark{margin-bottom:32px}
+.mark{height:auto}.hero .mark{width:min(480px,100%);margin-bottom:40px}.foot .mark{margin-bottom:32px}
 .with-plug{display:flex;justify-content:space-between;align-items:center;gap:32px}.plug-logo{width:250px;height:auto;flex:none}.crew h2:has(.plug){display:flex;align-items:center;gap:14px}.crew h2 .plug{width:auto;height:58px;aspect-ratio:auto;object-fit:contain;background:none;border-radius:0;margin:0;flex:none}
 .brand small{color:var(--soft);font-size:.8rem;white-space:nowrap}#nav{margin-left:auto}
 #nav{display:flex;gap:6px;align-items:center}
