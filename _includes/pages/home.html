@@ -52,14 +52,14 @@
   </div>
 </section>
 
-{% assign js = site.data.publications | where: "type", "journal" %}{% assign total = 0 %}{% assign corr = 0 %}{% for p in js %}{% unless p.num == "*" %}{% assign total = total | plus: 1 %}{% if p.authors contains "Kim, Y.*" or p.authors contains "Yonghun Kim*" %}{% assign corr = corr | plus: 1 %}{% endif %}{% endunless %}{% endfor %}
+{% assign js = site.data.publications | where: "type", "journal" %}{% assign total = 0 %}{% assign lead = 0 %}{% for p in js %}{% unless p.num == "*" %}{% assign total = total | plus: 1 %}{% assign first = p.authors | slice: 0, 10 %}{% if first == "<b>Kim, Y." or p.authors contains "Kim, Y.*" or p.authors contains "Yonghun Kim*" %}{% assign lead = lead | plus: 1 %}{% endif %}{% endunless %}{% endfor %}
 {% assign patents = site.data.publications | where: "type", "patent" %}{% assign alumni = site.data.members | where: "group", "alumni" %}
 <section class="papers">
   <div class="wrap">
     <div class="head"><h2>{% if ko %}최근 저널 논문{% else %}Recent journal papers{% endif %}</h2><a class="more" href="publications/index.html">{% if ko %}논문 모두 보기{% else %}All publications{% endif %}</a></div>
     <dl class="nums">
       <div><dd>{{ total }}</dd><dt>{% if ko %}국제 저널 논문{% else %}international journal papers{% endif %}</dt></div>
-      <div><dd>{{ corr }}</dd><dt>{% if ko %}교신저자 논문{% else %}as corresponding author{% endif %}</dt></div>
+      <div><dd>{{ lead }}</dd><dt>{% if ko %}주저자 논문<br>(제1저자 및 교신저자 포함){% else %}as lead author<br>(first or corresponding){% endif %}</dt></div>
       <div><dd>{{ patents.size }}</dd><dt>{% if ko %}등록 특허{% else %}registered patents{% endif %}</dt></div>
       <div><dd>{{ alumni.size }}</dd><dt>{% if ko %}산업계와 연구소의 석사 졸업생{% else %}M.S. alumni in industry and institutes{% endif %}</dt></div>
     </dl>
