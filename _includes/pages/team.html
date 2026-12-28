@@ -28,7 +28,7 @@
   <h2>{{ kv[1] }}</h2>
   <ul>
   {% for m in ms %}
-    <li>{% if m.photo %}<img src="{{ a }}{{ m.photo }}" alt="{% if ko %}{{ m.name_ko }}{% else %}{{ m.name }}{% endif %}" loading="lazy">{% else %}<span class="ph" aria-hidden="true">{{ m.name | slice: 0 }}</span>{% endif %}
+    <li>{% if m.photo %}<img src="{{ a }}{{ m.photo }}" alt="{% if m.photo_original %}{% if ko %}인물 그림{% else %}Illustrated portrait{% endif %}{% elsif ko %}{{ m.name_ko }}{% else %}{{ m.name }}{% endif %}" loading="lazy">{% else %}<span class="ph" aria-hidden="true">{{ m.name | slice: 0 }}</span>{% endif %}
       <div><h3>{% if ko and m.name_ko %}{{ m.name_ko }} <span>{{ m.name }}</span>{% else %}{{ m.name }}{% if m.name_ko %} <span>{{ m.name_ko }}</span>{% endif %}{% endif %}</h3>
       {% if m.now %}<p class="now">{% if ko %}{{ m.now_ko | default: m.now }}{% else %}{{ m.now }}{% endif %}</p>{% endif %}<p>{{ m[k_role] | default: m.role }}</p>{% if m.joined %}<p>{% if ko %}{{ m.joined_ko | default: m.joined }}{% else %}{{ m.joined }}{% endif %}</p>{% endif %}{% if m.interest %}<p class="int">{% if ko %}{{ m.interest_ko | default: m.interest }}{% else %}{{ m.interest }}{% endif %}</p>{% endif %}{% if m.email %}<p><a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}{% if m.phone %}<p>{{ m.phone }}</p>{% endif %}</div></li>
   {% endfor %}
