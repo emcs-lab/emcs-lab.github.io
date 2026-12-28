@@ -25,7 +25,7 @@
 | 연락처 | `_layouts/default.html` |
 | 소식, 갤러리 분류의 번역 | `_data/labels.yml` |
 | 디자인 고르기 (블랙 또는 흰색과 파란색) | `_config.yml`의 `look` (`dark` 또는 `light`) |
-| 로고 (대표 로고 `emcs-*`, 중간에 쓰는 플러그 로고 `plug-*`, 탭 아이콘 `icon*`, 공유 미리보기 `share-*`) | `assets/img/logo` |
+| 로고 (대표 로고 `emcs-*`, 연구실 이름이 들어간 `emcs-name-*`, 중간에 쓰는 플러그 로고 `plug-*`, 탭 아이콘 `icon*`, 공유 미리보기 `share-*`) | `assets/img/logo` |
 | 색, 글꼴, 간격 | `assets/css/style.css` |
 
 GitHub 웹에서 파일을 열고 연필 아이콘을 눌러 고친 뒤 Commit 하면 1~2분 안에 반영됩니다.
