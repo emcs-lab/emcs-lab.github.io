@@ -1,0 +1,6 @@
+{% comment %} 페이지의 언어(lang)에 따라 쓸 값을 정합니다. 모든 페이지와 레이아웃의 맨 앞에서 부릅니다.
+  ko: 한국어 화면인지 / a: 사이트 맨 위 폴더까지의 경로 / k_*: 데이터 파일에서 읽을 항목 이름 {% endcomment %}
+{% assign ko = false %}{% assign sfx = "" %}{% if page.lang == "ko" %}{% assign ko = true %}{% assign sfx = "_ko" %}{% endif %}
+{% assign a = "" %}{% assign parts = page.path | split: "/" %}{% for part in parts %}{% unless forloop.last %}{% assign a = a | append: "../" %}{% endunless %}{% endfor %}
+{% assign labels = site.data.labels[page.lang] %}
+{% assign k_title = "title" | append: sfx %}{% assign k_text = "text" | append: sfx %}{% assign k_caption = "caption" | append: sfx %}{% assign k_short = "short" | append: sfx %}{% assign k_role = "role" | append: sfx %}

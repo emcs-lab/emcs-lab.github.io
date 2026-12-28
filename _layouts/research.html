@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% include lang.html %}{% assign r = site.data.research | where: "slug", page.slug | first %}
+<section class="page"><div class="wrap">
+  <p class="crumb"><a href="index.html">{% if ko %}연구{% else %}Research{% endif %}</a></p>
+  <h1>{{ r[k_title] | default: r.title | default: r.title_ko }}</h1>
+  <p class="lead">{% if ko %}{{ r.lead_ko | default: r.lead }}{% else %}{{ r.lead }}{% endif %}</p>
+</div></section>
+<section class="wrap detail">
+  <div class="text">{% if ko %}{{ r.body_ko | default: r.body }}{% else %}{{ r.body }}{% endif %}</div>
+  <aside>
+    <h2>{% if ko %}키워드{% else %}Keywords{% endif %}</h2><ul class="tags">{% if ko %}{% assign kws = r.keywords_ko | default: r.keywords %}{% else %}{% assign kws = r.keywords %}{% endif %}{% for t in kws %}<li>{{ t }}</li>{% endfor %}</ul>
+    <h2>{% if ko %}연구원{% else %}Members{% endif %}</h2><ul class="who">{% for m in r.members %}{% assign p = site.data.members | where: "name", m | first %}<li>{% if p.photo %}<img src="{{ a }}{{ p.photo }}" alt="" width="48" height="48">{% endif %}<span>{% if ko %}{{ p.name_ko }} {{ m }}{% else %}{{ m }} {{ p.name_ko }}{% endif %}</span></li>{% endfor %}</ul>
+  </aside>
+</section>
+{% if r.figures %}<section class="wrap figs">
+{% for f in r.figures %}{% assign fc = f[k_caption] | default: f.caption %}  <figure>{% if f.sheet %}<div class="sheet"><a href="{{ a }}{{ f.src }}" data-zoom><img src="{{ a }}{{ f.src }}" alt="{{ fc | escape }}" loading="lazy"></a></div>{% else %}<img src="{{ a }}{{ f.src }}" alt="" loading="lazy">{% endif %}<figcaption>{{ fc }}</figcaption></figure>
+{% endfor %}</section>{% endif %}
+{% if r.pubs %}<section class="wrap related"><h2>{% if ko %}관련 논문{% else %}Related publications{% endif %}</h2><ol class="list">
+{% for k in r.pubs %}{% assign p = site.data.publications | where: "key", k | first %}{% include paper.html p=p year=true %}{% endfor %}
+</ol></section>{% endif %}
+<nav class="wrap others" aria-label="{% if ko %}다른 연구 분야{% else %}Other research areas{% endif %}">{% for o in site.data.research %}{% unless o.slug == page.slug %}<a href="{{ o.slug }}.html">{{ o[k_title] | default: o.title | default: o.title_ko }}</a>{% endunless %}{% endfor %}</nav>

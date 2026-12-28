@@ -1,0 +1,16 @@
+{% include lang.html %}<section class="page"><div class="wrap">
+  <h1>{% if ko %}연구{% else %}Research{% endif %}</h1>
+  <p class="lead">{% if ko %}전기 모터 구동 제어부터 차량 동역학까지 연구합니다. 모든 주제는 동역학 모델, 강인 제어 법칙, 하드웨어 시험이라는 같은 방법을 따릅니다.{% else %}Our scope runs from electric motor drive control to vehicle dynamics. Every topic shares one method: a dynamics model, a robust control law, and a hardware test.{% endif %}</p>
+</div></section>
+<section class="wrap topics">
+{% for r in site.data.research %}
+  <article>
+    <h2><a href="{{ r.slug }}.html">{{ r[k_title] | default: r.title | default: r.title_ko }}</a></h2>
+    <div><p>{{ r[k_short] | default: r.short | default: r.short_ko }}</p><ul class="tags">{% if ko %}{% assign kws = r.keywords_ko | default: r.keywords %}{% else %}{% assign kws = r.keywords %}{% endif %}{% for t in kws %}<li>{{ t }}</li>{% endfor %}</ul></div>
+  </article>
+{% endfor %}
+</section>
+<section class="wrap pair">
+  <figure><img src="{{ a }}assets/img/research/evlab-dyno.jpg" alt="{% if ko %}EV LAB의 모터 다이나모미터{% else %}Motor dynamometer in the EV LAB{% endif %}"><figcaption>{% if ko %}EV LAB의 모터 다이나모미터{% else %}Motor dynamometer in the EV LAB{% endif %}</figcaption></figure>
+  <figure><img src="{{ a }}assets/img/research/evlab-inverter.jpg" alt="{% if ko %}주황색 고전압 케이블로 모터와 연결된 인버터{% else %}Inverter connected to a motor with orange high-voltage cables{% endif %}"><figcaption>{% if ko %}인버터와 모터 연동 시험{% else %}Testing the inverter with the motor{% endif %}</figcaption></figure>
+</section>

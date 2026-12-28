@@ -1,0 +1,10 @@
+# 강의 목록입니다. group: undergrad(학부) / grad(대학원)
+# title은 영어 화면, title_ko는 한국어 화면에 나옵니다.
+- { group: "undergrad", title: "Mechanical Vibrations", title_ko: "기계진동학" }
+- { group: "undergrad", title: "Dynamics", title_ko: "동역학" }
+- { group: "undergrad", title: "Eco-friendly Mobility Control Technology", title_ko: "친환경모빌리티제어기술" }
+- { group: "undergrad", title: "Project Information Technology & Automation (MATLAB)", title_ko: "프로젝트 정보기술 및 자동화 (MATLAB)" }
+- { group: "grad", title: "Robust Control", title_ko: "강인제어" }
+- { group: "grad", title: "Nonlinear Control", title_ko: "비선형제어" }
+- { group: "grad", title: "Vehicle Dynamics", title_ko: "차량동역학" }
+- { group: "grad", title: "Linear Systems", title_ko: "선형시스템" }

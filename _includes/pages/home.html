@@ -1,0 +1,96 @@
+{% include lang.html %}<section class="hero">
+  <div class="wrap">
+    <div class="say">
+      <h1>{% if ko %}모터의 토크에서<br>차량의 움직임까지{% else %}From motor torque to vehicle motion{% endif %}</h1>
+      <p class="lead">{% if ko %}전기차와 로봇이 더 정밀하고 안정적으로 움직이도록 제어 기술을 연구합니다. 모터제어와 강인제어를 바탕으로 진동제어, 전력전자제어, 자율주행까지 폭넓게 다룹니다.{% else %}We study control that makes electric vehicles and robots move precisely and reliably. Building on motor control and robust control, our work spans vibration control, power electronics control and autonomous driving.{% endif %}</p>
+      <p class="ko">{% if ko %}친환경 모빌리티 제어 및 시스템 연구실, 충남대학교 기계공학부{% else %}Eco-friendly Mobility Control and Systems Lab<br>School of Mechanical Engineering, Chungnam National University{% endif %}</p>
+      <p class="row"><a class="btn" href="research/index.html">{% if ko %}연구 보기{% else %}See our research{% endif %}</a><a class="btn ghost" href="publications/index.html">{% if ko %}논문 보기{% else %}Read the papers{% endif %}</a></p>
+    </div>
+    <figure class="motor">
+      <svg id="motor" viewBox="0 0 560 560" role="img" aria-label="{% if ko %}영구자석 동기 모터 단면. 3상 전류가 회전자를 돌리는 모습{% else %}Cross-section of a permanent magnet synchronous motor with three-phase currents turning the rotor{% endif %}"></svg>
+      <figcaption>{% if ko %}3상 전류로 회전하는 영구자석 모터{% else %}Three-phase currents turning a permanent-magnet motor{% endif %}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="news" id="news">
+  <div class="wrap">
+    <h2>{% if ko %}최근 소식{% else %}Latest updates{% endif %}</h2>
+    <ul class="feed">
+    {% for n in site.data.news limit: 11 %}<li><time>{{ n.date }}</time><p>{{ n[k_text] | default: n.text | default: n.text_ko }}</p><em>{{ labels[n.tag] | default: n.tag }}</em></li>
+    {% endfor %}
+    </ul>
+    <div class="head sub"><h3>{% if ko %}갤러리{% else %}From the gallery{% endif %}</h3><a class="more" href="gallery.html">{% if ko %}사진 모두 보기{% else %}All photos{% endif %}</a></div>
+    <div class="trio">
+    {% for g in site.data.gallery limit: 3 %}
+      <a class="post" href="gallery.html#{{ g.id }}">
+        <img src="{{ a }}{{ g.photos[0].src }}" alt="" loading="lazy">
+        <span class="meta"><em>{{ labels[g.category] | default: g.category }}</em> {{ g.date }}</span>
+        <b>{{ g[k_title] | default: g.title | default: g.title_ko }}</b>
+      </a>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="research">
+  <div class="wrap">
+    <div class="head"><h2>{% if ko %}인버터 스위치에서 차체까지{% else %}From the inverter switch to the vehicle body{% endif %}</h2><a class="more" href="research/index.html">{% if ko %}연구 모두 보기{% else %}All research{% endif %}</a></div>
+    <div class="shots">
+      <a href="research/torque.html"><img src="{{ a }}assets/img/research/evlab-testcell.jpg" alt="{% if ko %}파란색 전력 장치와 모터, 인버터가 놓인 EV LAB 다이나모미터 시험실{% else %}EV LAB dynamometer cell with blue power cabinets, a motor and an inverter{% endif %}"><span><b>EV LAB</b>{% if ko %}전기차 구동 모터를 시험하는 다이나모미터{% else %}Dynamometer for testing EV traction motors{% endif %}</span></a>
+      <a href="research/pcs.html"><img src="{{ a }}assets/img/research/evlab-inverter.jpg" alt="{% if ko %}주황색 고전압 케이블로 모터와 연결된 인버터{% else %}Inverter connected to a motor with orange high-voltage cables{% endif %}" loading="lazy"><span><b>{% if ko %}모터제어와 전력전자{% else %}Motor control and power electronics{% endif %}</b>{% if ko %}인버터와 모터 연동 시험{% else %}Testing the inverter with the motor{% endif %}</span></a>
+      <a href="research/nvh.html"><img src="{{ a }}assets/img/research/vehicle-test.jpg" alt="{% if ko %}시험 장비 위에 올려진 흰색 전기 트럭{% else %}White electric truck on a vehicle test rig{% endif %}" loading="lazy"><span><b>{% if ko %}진동제어{% else %}Vibration control{% endif %}</b>{% if ko %}전기 트럭 실차 시험{% else %}Testing an electric truck{% endif %}</span></a>
+      <a href="research/autonomy.html"><img src="{{ a }}assets/img/research/robot-slope.jpg" alt="{% if ko %}풀밭 경사지를 오르는 노란색 궤도형 자율주행 로봇{% else %}Yellow tracked autonomous robot climbing a grass slope{% endif %}" loading="lazy"><span><b>{% if ko %}자율주행{% else %}Autonomous driving{% endif %}</b>{% if ko %}경사지를 오르는 제초로봇{% else %}Weeding robot climbing a slope{% endif %}</span></a>
+    </div>
+    <div class="split">
+      <ul>
+      {% for r in site.data.research %}
+        <li><a href="research/{{ r.slug }}.html"><h3>{{ r[k_title] | default: r.title | default: r.title_ko }}</h3><p>{{ r[k_short] | default: r.short | default: r.short_ko }}</p></a></li>
+      {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% assign js = site.data.publications | where: "type", "journal" %}{% assign total = 0 %}{% assign corr = 0 %}{% for p in js %}{% unless p.num == "*" %}{% assign total = total | plus: 1 %}{% if p.authors contains "Kim, Y.*" or p.authors contains "Yonghun Kim*" %}{% assign corr = corr | plus: 1 %}{% endif %}{% endunless %}{% endfor %}
+{% assign patents = site.data.publications | where: "type", "patent" %}{% assign alumni = site.data.members | where: "group", "alumni" %}
+<section class="papers">
+  <div class="wrap">
+    <div class="head"><h2>{% if ko %}최근 저널 논문{% else %}Recent journal papers{% endif %}</h2><a class="more" href="publications/index.html">{% if ko %}논문 모두 보기{% else %}All publications{% endif %}</a></div>
+    <dl class="nums">
+      <div><dd>{{ total }}</dd><dt>{% if ko %}국제 저널 논문{% else %}international journal papers{% endif %}</dt></div>
+      <div><dd>{{ corr }}</dd><dt>{% if ko %}교신저자 논문{% else %}as corresponding author{% endif %}</dt></div>
+      <div><dd>{{ patents.size }}</dd><dt>{% if ko %}등록 특허{% else %}registered patents{% endif %}</dt></div>
+      <div><dd>{{ alumni.size }}</dd><dt>{% if ko %}산업계와 연구소의 석사 졸업생{% else %}M.S. alumni in industry and institutes{% endif %}</dt></div>
+    </dl>
+    <ol class="list">
+    {% assign n = 0 %}{% for p in js %}{% unless p.note == "Under review" %}{% if n < 4 %}{% assign n = n | plus: 1 %}{% include paper.html p=p year=true %}{% endif %}{% endunless %}{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="wrap">
+    <h2>{% if ko %}차세대 전기차와 로봇의 구동 기술을 함께 만들어 갈 분을 찾습니다{% else %}Build the drives behind the next generation of EVs and robots{% endif %}</h2>
+    <div class="ways">
+      <div><h3>{% if ko %}학부연구생{% else %}Undergraduate researcher{% endif %}</h3><p>{% if ko %}대학원 진학을 결정하기 전에 인버터, DSP 펌웨어, 모터 시험 벤치를 직접 다뤄 보고 싶은 충남대학교 기계공학부 학생을 기다립니다.{% else %}CNU mechanical engineering students who want hands-on experience with inverters, DSP firmware and motor test benches before deciding on graduate study.{% endif %}</p></div>
+      <div><h3>{% if ko %}석사 및 석박사통합과정{% else %}M.S. or integrated program{% endif %}</h3><p>{% if ko %}시뮬레이션(MATLAB/Simulink, PSIM)부터 DSP 구현, 다이나모미터 시험까지 과제 전 과정을 직접 이끕니다. 산업체와 함께하는 과제도 많습니다.{% else %}Full project ownership from simulation (MATLAB/Simulink, PSIM) to DSP implementation and dynamometer testing, often with industry partners.{% endif %}</p></div>
+      <div><h3>{% if ko %}박사과정{% else %}Ph.D.{% endif %}</h3><p>{% if ko %}강인 제어 이론을 실제 전기 구동 시스템에 적용하는 깊이 있는 연구를 합니다. 국제 학회 참가와 저널 논문 게재를 지원합니다.{% else %}Deep work on robust control theory applied to real electric drives, with support for international conference travel and journal publication.{% endif %}</p></div>
+    </div>
+    <div class="apply">
+      <p>{% if ko %}<b>지원 방법</b> 이력서와 성적증명서, 만들어 보고 싶은 것을 한 단락으로 적어 이메일로 보내 주세요. 졸업생들은 현대자동차, 기아, LS일렉트릭, 레인보우로보틱스, 한국기계연구원, 한국원자력연구원에서 일하고 있습니다. 공학4호관 223호(E4-223) 연구실 방문도 환영합니다.{% else %}<b>How to apply</b> Send a short e-mail with your CV, transcript and one paragraph on what you want to build. Our alumni are now at Hyundai Motor, KIA, LS Electric, Rainbow Robotics, KIMM and KAERI. Lab visits are welcome at E4-223.{% endif %}</p>
+      <a class="btn" href="mailto:Yonghun.kim@cnu.ac.kr">{% if ko %}김용훈 교수에게 메일 보내기{% else %}Email Prof. Kim{% endif %}</a>
+    </div>
+  </div>
+</section>
+
+<section class="lectures" id="lectures">
+  <div class="wrap">
+    <h2>{% if ko %}강의{% else %}Lectures{% endif %}</h2>
+    <div class="terms">
+    {% assign terms = "undergrad,grad" | split: "," %}{% for t in terms %}{% assign ls = site.data.lectures | where: "group", t %}
+      <div><h3>{% if t == "undergrad" %}{% if ko %}학부{% else %}Undergraduate{% endif %}{% else %}{% if ko %}대학원{% else %}Graduate{% endif %}{% endif %}</h3><ul>{% for l in ls %}<li>{{ l[k_title] | default: l.title | default: l.title_ko }}</li>{% endfor %}</ul></div>
+    {% endfor %}
+    </div>
+  </div>
+</section>

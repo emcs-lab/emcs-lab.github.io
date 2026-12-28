@@ -1,0 +1,22 @@
+{% include lang.html %}<section class="page"><div class="wrap"><h1>{% if ko %}갤러리{% else %}Gallery{% endif %}</h1><p class="lead">{% if ko %}학회와 수상, 연구실의 일상을 모았습니다.{% else %}Conferences, awards and days out with the lab.{% endif %}</p></div></section>
+<section class="wrap">
+  <div class="albums">
+  {% for g in site.data.gallery %}
+    <a class="post" id="{{ g.id }}" href="#{{ g.id }}" data-album="d-{{ g.id }}">
+      <img src="{{ a }}{{ g.photos[0].src }}" alt="" loading="lazy">
+      <span class="meta"><em>{{ labels[g.category] | default: g.category }}</em> {{ g.date }} · {% if ko %}사진 {{ g.photos.size }}장{% else %}{{ g.photos.size }} photo{% if g.photos.size > 1 %}s{% endif %}{% endif %}</span>
+      <b>{{ g[k_title] | default: g.title | default: g.title_ko }}</b>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+{% for g in site.data.gallery %}
+{% assign gt = g[k_title] | default: g.title | default: g.title_ko %}{% assign gx = g[k_text] | default: g.text | default: g.text_ko %}
+<dialog id="d-{{ g.id }}" aria-label="{{ gt | escape }}">
+  <header><h2>{{ gt }}</h2><button class="x" >{% if ko %}닫기{% else %}Close{% endif %}</button></header>
+  <div class="in">
+  {% for t in gx %}<p>{{ t }}</p>{% endfor %}
+  {% for p in g.photos %}{% assign pc = p[k_caption] | default: p.caption | default: p.caption_ko %}<figure><img src="{{ a }}{{ p.src }}" alt="{{ pc | default: gt | escape }}" loading="lazy">{% if pc %}<figcaption>{{ pc }}</figcaption>{% endif %}</figure>{% endfor %}
+  </div>
+</dialog>
+{% endfor %}
