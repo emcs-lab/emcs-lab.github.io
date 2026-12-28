@@ -162,9 +162,9 @@
   pubs: [J28, J24, J17, J15, J14, J5]
   members: ["Dongpin Kim", "Jaehyeong Park"]
   figures:
-    - src: assets/img/research/evlab-power.jpg
-      caption: "Power supply and measurement equipment in the EV LAB"
-      caption_ko: "EV LAB의 전원 및 계측 장비"
+    - src: assets/img/research/motor-power.jpg
+      caption: "Power supply and measurement during a motor powertrain test"
+      caption_ko: "모터 동력계 시스템 시험의 전원 및 계측"
 
 - slug: autonomy
   title: "Autonomous Mobility Systems"
