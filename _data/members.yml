@@ -9,7 +9,7 @@
   role: "Integrated M.S. and Ph.D. student (Mar. 2024~)"
   role_ko: "석박사통합과정 (2024.03~)"
   interest: "Motor Control / PCS"
-  email: "gkswnd308@gmail.com"
+  email: "gkswnd308@o.cnu.ac.kr"
   photo: "assets/img/team/dongpin-kim.jpg"
 
 - group: "phd"
@@ -27,6 +27,7 @@
   role: "M.S. candidate (Mar. 2026~)"
   role_ko: "석사과정 (2026.03~)"
   interest: "PCS (Power Conditioning System)"
+  email: "20200229@o.cnu.ac.kr"
   photo: "assets/img/team/jaehyeong-park.jpg"
 
 - group: "ms"
@@ -35,6 +36,7 @@
   role: "M.S. candidate (Mar. 2026~)"
   role_ko: "석사과정 (2026.03~)"
   interest: "Sensorless Motor Control"
+  email: "cin07033@o.cnu.ac.kr"
   photo: "assets/img/team/jungyeon-lee.jpg"
 
 - group: "ms"
@@ -43,6 +45,7 @@
   role: "M.S. candidate (Mar. 2026~)"
   role_ko: "석사과정 (2026.03~)"
   interest: "Motor Inverter / PMSM Control"
+  email: "jake0713@o.cnu.ac.kr"
   photo: "assets/img/team/junseo-choi.jpg"
 
 - group: "ms"
@@ -58,6 +61,7 @@
   name: "Prajwol Tamang"
   role: "M.S. candidate (Sep. 2026~)"
   role_ko: "석사과정 (2026.09~)"
+  email: "tamangprajwol@o.cnu.ac.kr"
 
 - group: "undergrad"
   name: "Donghyeon Park"
@@ -88,6 +92,7 @@
   role_ko: "충남대학교 기계공학부 (2022.03~)"
   joined: "Joined EMCS in May 2026"
   joined_ko: "2026.05 연구실 합류"
+  email: "202202183@o.cnu.ac.kr"
   photo: "assets/img/team/jutae-park.jpg"
 
 - group: "undergrad"
@@ -97,6 +102,7 @@
   role_ko: "충남대학교 기계공학부 (2022.03~)"
   joined: "Joined EMCS in May 2026"
   joined_ko: "2026.05 연구실 합류"
+  email: "202202185@o.cnu.ac.kr"
 
 - group: "undergrad"
   name: "Shinhaeng Lee"
@@ -106,7 +112,7 @@
   joined: "Joined EMCS in Jul. 2026"
   joined_ko: "2026.07 연구실 합류"
   interest: "Motor Control / Autonomous Driving System"
-  email: "green700987@gmail.com"
+  email: "leeshin011@o.cnu.ac.kr"
   photo: "assets/img/team/shinhaeng-lee.jpg"
 
 - group: "alumni"
