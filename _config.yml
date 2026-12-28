@@ -1,0 +1,5 @@
+title: EMCS Lab
+url: https://emcs-lab.github.io
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+# 디자인: dark = 블랙, light = 흰 바탕과 파란색
+look: dark

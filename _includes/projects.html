@@ -1,0 +1,6 @@
+<section class="wrap projects">
+  <h2>{{ include.heading }} <span>{{ include.items.size }}</span></h2>
+  <ul>
+  {% for p in include.items %}{% if ko %}{% assign by = p.sponsor_ko | default: p.sponsor %}{% assign sm = p.summary_ko | default: p.summary %}{% else %}{% assign by = p.sponsor %}{% assign sm = p.summary %}{% endif %}{% assign role = p[k_role] | default: p.role %}<li><time>{{ p.period }}</time><div><h3>{{ p[k_title] | default: p.title | default: p.title_ko }}</h3>{% if by %}<p class="by">{{ by }}</p>{% endif %}{% if role %}<p class="role">{{ role }}</p>{% endif %}{% if sm %}<p>{{ sm }}</p>{% endif %}</div></li>
+  {% endfor %}</ul>
+</section>

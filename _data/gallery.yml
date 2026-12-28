@@ -1,0 +1,227 @@
+# 갤러리입니다. 새 소식은 맨 위에 추가하세요. 맨 위 3개가 첫 화면의 Latest updates에 나옵니다.
+# title, text, caption은 영어 화면, _ko가 붙은 값은 한국어 화면에 나옵니다. 한쪽만 적으면 두 화면에 같이 나옵니다.
+# category: 학회 / 수상 / 졸업 / 세미나 / 행사. id는 영문으로 겹치지 않게 적으세요.
+
+- id: "2026-iccas"
+  date: "2026.10.28"
+  category: "학회"
+  title: "ICCAS 2026, Sapporo, Japan"
+  title_ko: "ICCAS 2026 참가 (일본 삿포로)"
+  text:
+    - "Graduate students of the lab attended ICCAS 2026. Prof. Yonghun Kim chaired the ICROS Daejeon-Chungcheong Organized Session."
+  text_ko:
+    - "연구실 대학원생들이 ICCAS 2026에 참가했습니다. 김용훈 교수님은 ICROS 대전·충청지부 기획 세션의 좌장을 맡았습니다."
+  photos:
+    - src: "assets/img/gallery/2026-iccas-1.jpg"
+
+- id: "2026-teachers-day"
+  date: "2026.05.16"
+  category: "행사"
+  title: "Teachers' Day 2026"
+  title_ko: "2026 스승의 날 행사"
+  text:
+    - "We celebrated Teachers' Day together with our alumni."
+    - "It was a chance to thank Prof. Kim and to share memories as a lab."
+  text_ko:
+    - "스승의 날을 맞아 졸업생 선배님들까지 함께 참여하여 뜻깊은 시간을 가졌습니다."
+    - "교수님께 감사의 마음을 전하며 연구실 구성원 간의 소중한 추억을 나누는 자리가 되었습니다."
+  photos:
+    - src: "assets/img/gallery/2026-teachers-day-1.jpg"
+    - src: "assets/img/gallery/2026-teachers-day-2.jpg"
+
+- id: "2026-zhejiang"
+  date: "2026.02.09"
+  category: "세미나"
+  title: "Seminar at Zhejiang University and visit to the Huzhou institute, China, 2026"
+  title_ko: "2026 중국 저장대학교 세미나 및 후저우 연구소 견학"
+  photos:
+    - src: "assets/img/gallery/2026-zhejiang-1.jpg"
+    - src: "assets/img/gallery/2026-zhejiang-2.jpg"
+      caption: "Visiting Zhejiang University"
+      caption_ko: "저장대학교 방문"
+    - src: "assets/img/gallery/2026-zhejiang-3.jpg"
+      caption: "Seminar at Zhejiang University: lab introduction and research trends, Prof. Yonghun Kim"
+      caption_ko: "저장대학교 세미나 - 연구실 소개 및 연구 동향, 김용훈 교수님"
+    - src: "assets/img/gallery/2026-zhejiang-4.jpg"
+      caption: "Visiting the Huzhou institute"
+      caption_ko: "후저우 연구소 방문"
+    - src: "assets/img/gallery/2026-zhejiang-5.jpg"
+      caption: "Visiting the site of the Provisional Government of the Republic of Korea"
+      caption_ko: "대한민국 임시정부 방문"
+    - src: "assets/img/gallery/2026-zhejiang-6.jpg"
+      caption: "Shopping mall tour in Hangzhou"
+      caption_ko: "항저우 쇼핑몰 투어"
+    - src: "assets/img/gallery/2026-zhejiang-7.jpg"
+      caption: "Sightseeing at West Lake"
+      caption_ko: "서호 관광"
+
+- id: "2025-ksae-fall"
+  date: "2025.11.20"
+  category: "학회"
+  title: "KSAE 2025 Autumn Conference"
+  title_ko: "2025 한국자동차공학회 추계학술대회"
+  photos:
+    - src: "assets/img/gallery/2025-ksae-fall-1.jpg"
+      caption: "Analysis of a back-EMF based sensorless control system for permanent magnet motors, Mingyoo Seo"
+      caption_ko: "영구자석 모터의 역기전력 기반 센서리스 제어 시스템 분석, 서민규"
+    - src: "assets/img/gallery/2025-ksae-fall-2.jpg"
+      caption: "Model predictive control of autonomous vehicles using an LSTM neural state-space model / Vehicle dynamics error correction by data-driven residual learning and its use in MPC, Junsik Ham"
+      caption_ko: "LSTM 신경 상태공간 모델을 이용한 자율주행 차량의 모델 예측 제어 / 데이터 기반 잔차 학습을 활용한 차량 동역학 오차 보정과 MPC 적용, 함준식"
+    - src: "assets/img/gallery/2025-ksae-fall-3.jpg"
+      caption: "Active damping for anti-jerk control using transfer function based wheel speed estimation, Gangrok Yoo"
+      caption_ko: "전달함수 기반 휠 속도 추정을 활용한 Anti-jerk 제어용 Active Damping 기법, 유강록"
+
+- id: "2025-teachers-day"
+  date: "2025.05.15"
+  category: "행사"
+  title: "Teachers' Day 2025"
+  title_ko: "2025 스승의 날 행사"
+  photos:
+    - src: "assets/img/gallery/2025-teachers-day-1.jpg"
+
+- id: "2025-ksme-spring"
+  date: "2025.05.15"
+  category: "학회"
+  title: "KSME Dynamics, Control and Robotics Division Spring Conference 2025"
+  title_ko: "2025 대한기계학회 동역학·제어·로봇 부문 춘계학술대회"
+  photos:
+    - src: "assets/img/gallery/2025-ksme-spring-1.jpg"
+      caption: "High-fidelity IPMSM motor dynamometer simulation with MATLAB/Simulink and Simscape"
+      caption_ko: "MATLAB/Simulink와 Simscape를 이용한 IPMSM 고정밀 모터 다이나모미터 시뮬레이션"
+    - src: "assets/img/gallery/2025-ksme-spring-2.jpg"
+      caption: "Autonomous driving performance of adaptive model predictive control with a neural network tire model"
+      caption_ko: "NN기반 타이어 모델을 이용한 Adaptive Model Predictive Control 기법의 자율주행 성능 분석"
+
+- id: "2025-graduation"
+  date: "2025.02.25"
+  category: "졸업"
+  title: "Graduation, Feb. 25, 2025"
+  title_ko: "2025.02.25 졸업식"
+  text:
+    - "Congratulations to Hyunho Ye on completing the M.S. program!!"
+  text_ko:
+    - "예현호 석사과정 졸업을 축하드립니다!!"
+  photos:
+    - src: "assets/img/gallery/2025-graduation-1.jpg"
+    - src: "assets/img/gallery/2025-graduation-2.jpg"
+
+- id: "2025-kros-mt"
+  date: "2025.02.24"
+  category: "학회"
+  title: "Korea Robotics Society conference and lab retreat 2025"
+  title_ko: "2025 한국로봇학회 및 MT"
+  photos:
+    - src: "assets/img/gallery/2025-kros-mt-1.jpg"
+    - src: "assets/img/gallery/2025-kros-mt-2.jpg"
+    - src: "assets/img/gallery/2025-kros-mt-3.jpg"
+    - src: "assets/img/gallery/2025-kros-mt-4.jpg"
+    - src: "assets/img/gallery/2025-kros-mt-5.jpg"
+
+- id: "2024-kspe-fall"
+  date: "2024.12.10"
+  category: "학회"
+  title: "KSPE 2024 Autumn Conference (HICO, Gyeongju)"
+  title_ko: "2024 한국정밀공학회 추계학술대회 (경주 화백컨벤션센터)"
+  photos:
+    - src: "assets/img/gallery/2024-kspe-fall-1.jpg"
+    - src: "assets/img/gallery/2024-kspe-fall-2.jpg"
+
+- id: "2024-shark"
+  date: "2024.08.30"
+  category: "수상"
+  title: "Top Excellence Award at the SHARK Autonomous Driving Competition"
+  title_ko: "'샤크(SHARK) 자율주행 대회' 최우수상 수상"
+  text:
+    - "On August 30, the Seongnam Industry Promotion Agency and MORAI, a company specializing in autonomous driving simulation, held the SHARK Autonomous Driving Competition, in which teams compete on the virtual simulation platform SHARK (Seongnam Hightech Autonomous Road framework). Now in its second year, the competition aims to discover research talent in autonomous driving and to strengthen software competitiveness by training software engineers."
+    - "About 100 students took part in teams at the Seongnam Global Convergence Center, from universities including Kwangwoon, Kyung Hee, Dongguk, Sungkyunkwan, Ajou, Inha, Chungnam National and Hanyang. On a digital twin map of the Seongnam City Hall area, they followed a given route and completed missions such as recognizing and obeying traffic lights, avoiding obstacles in GPS-denied sections with the remaining sensors only, avoiding static and dynamic obstacles, and keeping a safe distance. The missions tested how well each team could handle situations that autonomous vehicles meet on real roads."
+    - "The team of Hyun-il Lee, Dongpin Kim, Mingyoo Seo, Gangrok Yoo and Junsik Ham, graduate students of the Eco-friendly Mobility Control and Systems Laboratory (advisor: Prof. Yonghun Kim), prepared with the support of two Chungnam National University programs, the robotics workforce training program (director: Seul Jung) and the hydrogen mobility powertrain talent program (director: Hongjip Kim), and won the Top Excellence Award."
+    - "In their first entry, they used MORAI's simulation platform, MORAI SIM, to drive the given route on the digital twin map of Seongnam City Hall while obeying signals, recognizing lanes, responding to sudden events and avoiding obstacles. They won the Top Excellence Award by showing the perception, decision and control skills that autonomous vehicles need on real roads."
+  text_ko:
+    - "지난 8월 30일, 성남산업진흥원과 자율주행 시뮬레이션 전문기업 모라이가 ‘샤크(SHARK, Seongnam Hightech Autonomous Road framework)’ 가상 시뮬레이션 플랫폼에서 자율주행 기술 역량을 겨루는 ‘샤크(SHARK) 자율주행대회’를 개최하였다. 올해 두 번째로 개최된 샤크주행대회는 자율주행 분야 연구 인재를 발굴하고, 소프트웨어 인력 양성을 통해 자율주행 소프트웨어 경쟁력을 강화하기 위해 마련된 행사이다."
+    - "성남글로벌융합센터에서 진행된 샤크 자율주행대회에는 광운대학교, 경희대학교, 동국대학교, 성균관대학교, 아주대학교, 인하대학교, 충남대학교, 한양대학교 등 국내 대학에 재학 중인 100여 명의 학생들이 팀을 이루어 참여했다. 참가 학생들은 ‘샤크’ 플랫폼을 활용해 디지털 트윈 기술로 구축된 성남 시청 맵 위에서 지정된 경로를 따라 이동하며, 신호등 인식 및 신호에 맞춘 주행 능력, GPS를 제외한 센서만으로 장애물을 회피하는 GPS 음영 구간 주행, 정적·동적 장애물 회피, 차량 거리 유지 등 다양한 미션을 수행했다. 이를 통해 참가자들은 자율주행차가 실제 도로에서 직면할 수 있는 다양한 상황과 시나리오에 대한 대응 능력을 평가받았다."
+    - "공과대학 대학원 기계공학과 친환경 모빌리티 제어 및 시스템 연구실(지도교수 김용훈)의 학생들로 구성된 이현일, 김동빈, 서민규, 유강록, 함준식 팀은 충남대학교 로봇인력양성사업단(단장 정슬) 및 수소모빌리티운전장치혁신인재양성사업단(단장 김홍집)의 지원을 통해 본 대회를 준비하였고, 최우수상을 받았다."
+    - "이들은 올해 첫 출전에서 모라이의 가상 시뮬레이션 플랫폼인 '모라이 심'을 활용하여 성남시청의 디지털 트위 지도상에서 지정된 경로를 주행하면서 신호 준수, 차선 인지, 돌발 상황 대응, 장애물 회피 등 다양한 미션을 성공적으로 수행했다. 이를 통해 자율주행차가 실제 도로에서 직면할 수 있는 다양한 상황에 대한 인지, 판단, 제어 능력을 발휘하며 최우수상을 수상하는 영예를 안았다."
+  photos:
+    - src: "assets/img/gallery/2024-shark-1.jpg"
+    - src: "assets/img/gallery/2024-shark-2.jpg"
+
+- id: "2024-graduation"
+  date: "2024.08.23"
+  category: "졸업"
+  title: "Graduation, Aug. 23, 2024"
+  title_ko: "2024.08.23 졸업식"
+  text:
+    - "Congratulations to Gihyeon Nam on completing the M.S. program."
+  text_ko:
+    - "남기현 석사과정 졸업을 축하드립니다."
+  photos:
+    - src: "assets/img/gallery/2024-graduation-1.jpg"
+    - src: "assets/img/gallery/2024-graduation-2.jpg"
+
+- id: "2024-icros"
+  date: "2024"
+  category: "학회"
+  title: "39th ICROS Annual Conference 2024 (DCC, Daejeon)"
+  title_ko: "2024 제 39회 제어로봇시스템학회 학술대회 (대전 DCC)"
+  photos:
+    - src: "assets/img/gallery/2024-icros-1.jpg"
+
+- id: "2024-ksae-spring"
+  date: "2024"
+  category: "수상"
+  title: "KSAE 2024 Spring Conference and lab retreat (Sono Calm Geoje)"
+  title_ko: "2024 한국자동차공학회 춘계학술대회 및 MT (소노캄 거제)"
+  text:
+    - "Congratulations to M.S. student Gihyeon Nam on the Best Presentation Paper Award (poster session)."
+  text_ko:
+    - "남기현 석사과정 우수발표 논문상 (포스터 발표 부문) 수상을 축하드립니다."
+  photos:
+    - src: "assets/img/gallery/2024-ksae-spring-1.jpg"
+    - src: "assets/img/gallery/2024-ksae-spring-2.jpg"
+    - src: "assets/img/gallery/2024-ksae-spring-3.jpg"
+
+- id: "2024-teachers-day"
+  date: "2024"
+  category: "행사"
+  title: "Teachers' Day 2024"
+  title_ko: "2024 스승의 날 행사"
+  photos:
+    - src: "assets/img/gallery/2024-teachers-day-1.jpg"
+    - src: "assets/img/gallery/2024-teachers-day-2.jpg"
+
+- id: "2024-cherry-blossom"
+  date: "2024"
+  category: "행사"
+  title: "Cherry blossoms 2024"
+  title_ko: "2024 벚꽃 구경"
+  photos:
+    - src: "assets/img/gallery/2024-cherry-blossom-1.jpg"
+    - src: "assets/img/gallery/2024-cherry-blossom-2.jpg"
+
+- id: "2023-winter-mt"
+  date: "2023"
+  category: "행사"
+  title: "Winter retreat 2023"
+  title_ko: "2023 동계 MT"
+  photos:
+    - src: "assets/img/gallery/2023-winter-mt-1.jpg"
+    - src: "assets/img/gallery/2023-winter-mt-2.jpg"
+    - src: "assets/img/gallery/2023-winter-mt-3.jpg"
+    - src: "assets/img/gallery/2023-winter-mt-4.jpg"
+
+- id: "2023-teachers-day"
+  date: "2023"
+  category: "행사"
+  title: "Teachers' Day 2023"
+  title_ko: "2023 스승의 날 행사"
+  photos:
+    - src: "assets/img/gallery/2023-teachers-day-1.jpg"
+
+- id: "2023-ksme-spring"
+  date: "2023"
+  category: "학회"
+  title: "KSME Dynamics and Control Division Spring Conference 2023 (BEXCO, Busan)"
+  title_ko: "2023 대한기계학회 동역학 및 제어부분 춘계학술대회 (부산 벡스코)"
+  photos:
+    - src: "assets/img/gallery/2023-ksme-spring-1.jpg"
+    - src: "assets/img/gallery/2023-ksme-spring-2.jpg"

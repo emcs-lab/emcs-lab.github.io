@@ -1,0 +1,6 @@
+{% include lang.html %}{% assign ongoing = site.data.projects | where: "status", "ongoing" %}{% assign completed = site.data.projects | where: "status", "completed" %}
+<section class="page"><div class="wrap"><h1>{% if ko %}과제{% else %}Projects{% endif %}</h1></div></section>
+{% if ko %}{% assign h1 = "수행 중" %}{% assign h2 = "완료" %}{% else %}{% assign h1 = "Ongoing" %}{% assign h2 = "Completed" %}{% endif %}
+{% if ongoing.size > 0 %}{% include projects.html heading=h1 items=ongoing %}{% endif %}
+{% if completed.size > 0 %}{% include projects.html heading=h2 items=completed %}{% endif %}
+{% if site.data.projects.size == 0 %}<section class="wrap topics"><p>{% if ko %}과제 정보를 준비하고 있습니다.{% else %}Project information is coming soon.{% endif %}</p></section>{% endif %}
