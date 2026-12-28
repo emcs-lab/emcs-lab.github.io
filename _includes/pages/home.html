@@ -17,7 +17,7 @@
   <div class="wrap">
     <h2>{% if ko %}최근 소식{% else %}Latest updates{% endif %}</h2>
     <ul class="feed">
-    {% for n in site.data.news limit: 10 %}<li><time>{{ n.date }}</time><p>{{ n[k_text] | default: n.text | default: n.text_ko }}</p><em>{{ labels[n.tag] | default: n.tag }}</em></li>
+    {% for n in site.data.news limit: 11 %}<li><time>{{ n.date }}</time><p>{{ n[k_text] | default: n.text | default: n.text_ko }}</p><em>{{ labels[n.tag] | default: n.tag }}</em></li>
     {% endfor %}
     </ul>
     <div class="head sub"><h3>{% if ko %}갤러리{% else %}From the gallery{% endif %}</h3><a class="more" href="gallery.html">{% if ko %}사진 모두 보기{% else %}All photos{% endif %}</a></div>

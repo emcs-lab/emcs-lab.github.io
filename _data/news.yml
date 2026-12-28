@@ -6,7 +6,8 @@
 - { date: "2026.10", tag: "Conference", text: "Graduate students of the lab attend ICCAS 2026 in Sapporo, Japan", text_ko: "연구실 대학원생 ICCAS 2026 참가 (일본 삿포로)" }
 - { date: "2026.10.14", tag: "Talk", text: "Invited talk at CCAT 2026 (CNU Conference of Advanced Technology)", text_ko: "CCAT 2026 (CNU Conference of Advanced Technology) 초청 강연" }
 - { date: "2026.09", tag: "Members", text: "Two new M.S. students join: Tran Viet Quang, Prajwol Tamang", text_ko: "석사과정 신입생 합류: 트란 비엣 광, Prajwol Tamang" }
-- { date: "2026.03", tag: "Members", text: "Jinsoo Park, Jutae Park, Minhyuk Park and Shinhaeng Lee join as undergraduate researchers", text_ko: "박진수, 박주태, 박민혁, 이신행 학부연구생 합류" }
+- { date: "2026.07", tag: "Members", text: "Shinhaeng Lee joins as an undergraduate researcher", text_ko: "이신행 학부연구생 합류" }
+- { date: "2026.03", tag: "Members", text: "Jinsoo Park, Jutae Park and Minhyuk Park join as undergraduate researchers", text_ko: "박진수, 박주태, 박민혁 학부연구생 합류" }
 - { date: "2026.03", tag: "Members", text: "Three new M.S. students join: Jaehyeong Park, Jungyeon Lee, Junseo Choi", text_ko: "석사과정 신입생 합류: 박재형, 이중연, 최준서" }
 - { date: "2026.02", tag: "Members", text: "Graduation: Hyeon-cheol Lee, Junsik Ham, Gangrok Yoo, Mingyoo Seo (M.S.)", text_ko: "석사 졸업: 이현철, 함준식, 유강록, 서민규" }
 - { date: "2025", tag: "Publication", text: "Paper published in Scientific Reports: DOB-based multiloop feedback for three-phase AC/DC converters", text_ko: "Scientific Reports 논문 게재: 3상 AC/DC 컨버터를 위한 외란 관측기 기반 다중루프 피드백" }
