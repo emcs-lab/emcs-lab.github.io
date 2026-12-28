@@ -1,6 +1,7 @@
 # 구성원 목록입니다. group: phd / ms / undergrad / alumni / staff
 # 영어 화면에는 role, interest, joined, now가, 한국어 화면에는 role_ko, joined_ko, now_ko가 나옵니다 (interest는 두 화면에 같이 쓰며, interest_ko가 있으면 한국어 화면에 씁니다).
 # 졸업하면 group을 alumni로 바꾸고 role과 now(현재 소속)를 적으세요. photo가 없으면 이니셜이 표시됩니다.
+# 졸업생 photo는 실제 얼굴이 아닌 그림입니다. 원래 사진은 photo_original에 있고 홈페이지에는 올라가지 않습니다. 되살리는 방법은 README.md에 있습니다.
 
 - group: "phd"
   name: "Dongpin Kim"
@@ -113,7 +114,8 @@
   role_ko: "석사 (2022.09 ~ 2024.08)"
   now: "LS Electric"
   now_ko: "LS일렉트릭"
-  photo: "assets/img/team/gihyeon-nam.jpg"
+  photo: "assets/img/team/alumni-1.jpg"
+  photo_original: "_archive/alumni-photos/gihyeon-nam.jpg"
 
 - group: "alumni"
   name: "Hyunho Ye"
@@ -122,7 +124,8 @@
   role_ko: "석사 (2023.03 ~ 2025.02)"
   now: "KIMM → LS Electric"
   now_ko: "한국기계연구원 → LS일렉트릭"
-  photo: "assets/img/team/hyunho-ye.jpg"
+  photo: "assets/img/team/alumni-2.jpg"
+  photo_original: "_archive/alumni-photos/hyunho-ye.jpg"
 
 - group: "alumni"
   name: "Hyun-il Lee"
@@ -131,7 +134,8 @@
   role_ko: "석사 (2023.03 ~ 2025.07)"
   now: "Hyundai Motor Company"
   now_ko: "현대자동차"
-  photo: "assets/img/team/hyun-il-lee.jpg"
+  photo: "assets/img/team/alumni-3.jpg"
+  photo_original: "_archive/alumni-photos/hyun-il-lee.jpg"
 
 - group: "alumni"
   name: "Ga-eun Sin"
@@ -140,7 +144,8 @@
   role_ko: "석사 (2023.03 ~ 2025.07)"
   now: "KAERI"
   now_ko: "한국원자력연구원"
-  photo: "assets/img/team/ga-eun-sin.jpg"
+  photo: "assets/img/team/alumni-4.jpg"
+  photo_original: "_archive/alumni-photos/ga-eun-sin.jpg"
 
 - group: "alumni"
   name: "Hyeon-cheol Lee"
@@ -149,7 +154,8 @@
   role_ko: "석사 (2023.03 ~ 2026.02)"
   now: "Rainbow Robotics"
   now_ko: "레인보우로보틱스"
-  photo: "assets/img/team/hyeon-cheol-lee.jpg"
+  photo: "assets/img/team/alumni-5.jpg"
+  photo_original: "_archive/alumni-photos/hyeon-cheol-lee.jpg"
 
 - group: "alumni"
   name: "Junsik Ham"
@@ -158,7 +164,8 @@
   role_ko: "석사 (2024.03 ~ 2026.02)"
   now: "Rainbow Robotics"
   now_ko: "레인보우로보틱스"
-  photo: "assets/img/team/junsik-ham.jpg"
+  photo: "assets/img/team/alumni-6.jpg"
+  photo_original: "_archive/alumni-photos/junsik-ham.jpg"
 
 - group: "alumni"
   name: "Gangrok Yoo"
@@ -167,7 +174,8 @@
   role_ko: "석사 (2024.03 ~ 2026.02)"
   now: "Hyundai Motor Company"
   now_ko: "현대자동차"
-  photo: "assets/img/team/gangrok-yoo.jpg"
+  photo: "assets/img/team/alumni-7.jpg"
+  photo_original: "_archive/alumni-photos/gangrok-yoo.jpg"
 
 - group: "alumni"
   name: "Mingyoo Seo"
@@ -176,7 +184,8 @@
   role_ko: "석사 (2024.03 ~ 2026.02)"
   now: "KIA"
   now_ko: "기아"
-  photo: "assets/img/team/mingyoo-seo.jpg"
+  photo: "assets/img/team/alumni-8.jpg"
+  photo_original: "_archive/alumni-photos/mingyoo-seo.jpg"
 
 - group: "staff"
   name: "Minjeong Kim"

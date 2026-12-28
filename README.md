@@ -31,6 +31,8 @@ GitHub 웹에서 파일을 열고 연필 아이콘을 눌러 고친 뒤 Commit �
 사진은 `assets/img/team` 또는 `assets/img/gallery`에 올리고, 데이터 파일에 그 경로를 적습니다.
 사진은 긴 변 1600px 이하의 JPG를 권장합니다.
 
+**졸업생 사진**: 홈페이지에는 실제 얼굴 대신 그림(`assets/img/team/alumni-1.jpg` 등)이 나옵니다. 원래 사진은 `_archive/alumni-photos`에 있으며, 밑줄로 시작하는 폴더라서 홈페이지에는 올라가지 않습니다. 되살리려면 사진을 `assets/img/team`으로 옮기고 `_data/members.yml`에서 그 사람의 `photo`를 새 경로로 바꿉니다.
+
 첫 화면의 논문, 특허, 졸업생 수는 데이터 파일에서 자동으로 셉니다.
 
 **연구 분야 추가**: `_data/research.yml`에 항목을 추가하고, `research/torque.html`과 `en/research/torque.html`을 각각 `<slug>.html`로 복사해 맨 위의 title, slug, description을 고칩니다.
