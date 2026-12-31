@@ -5,7 +5,7 @@
 - { date: "2026.10.28", tag: "Conference", text: "Prof. Kim chairs the ICROS Daejeon-Chungcheong Organized Session at ICCAS 2026", text_ko: "김용훈 교수, ICCAS 2026에서 ICROS 대전·충청지부 기획 세션 좌장" }
 - { date: "2026.10", tag: "Conference", text: "Graduate students of the lab attend ICCAS 2026 in Sapporo, Japan", text_ko: "연구실 대학원생 ICCAS 2026 참가 (일본 삿포로)" }
 - { date: "2026.10.14", tag: "Talk", text: "Invited talk at CCAT 2026 (CNU Conference of Advanced Technology)", text_ko: "CCAT 2026 (CNU Conference of Advanced Technology) 초청 강연" }
-- { date: "2026.09", tag: "Members", text: "Two new M.S. students join: Tran Viet Quang, Prajwol Tamang", text_ko: "석사과정 신입생 합류: 트란 비엣 광, Prajwol Tamang" }
+- { date: "2026.09", tag: "Members", text: "Two new M.S. students join: Tran Viet Quang, Tamang Prajwol", text_ko: "석사과정 신입생 합류: 트란 비엣 광, Tamang Prajwol" }
 - { date: "2026.07", tag: "Members", text: "Shinhaeng Lee joins as an undergraduate researcher", text_ko: "이신행 학부연구생 합류" }
 - { date: "2026.05", tag: "Members", text: "Jinsoo Park, Jutae Park and Minhyuk Park join as undergraduate researchers", text_ko: "박진수, 박주태, 박민혁 학부연구생 합류" }
 - { date: "2026.03", tag: "Members", text: "Three new M.S. students join: Jaehyeong Park, Jungyeon Lee, Junseo Choi", text_ko: "석사과정 신입생 합류: 박재형, 이중연, 최준서" }
