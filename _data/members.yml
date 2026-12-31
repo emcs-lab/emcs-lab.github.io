@@ -58,10 +58,12 @@
   photo: "assets/img/team/viet-quang-tran.jpg"
 
 - group: "ms"
-  name: "Prajwol Tamang"
+  name: "Tamang Prajwol"
   role: "M.S. candidate (Sep. 2026~)"
   role_ko: "석사과정 (2026.09~)"
+  interest: "Motor Control"
   email: "tamangprajwol@o.cnu.ac.kr"
+  photo: "assets/img/team/prajwol-tamang.jpg"
 
 - group: "undergrad"
   name: "Donghyeon Park"
