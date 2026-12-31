@@ -94,6 +94,7 @@
   role_ko: "충남대학교 기계공학부 (2022.03~)"
   joined: "Joined EMCS in May 2026"
   joined_ko: "2026.05 연구실 합류"
+  interest: "Motor Control"
   email: "202202183@o.cnu.ac.kr"
   photo: "assets/img/team/jutae-park.jpg"
 
@@ -104,7 +105,9 @@
   role_ko: "충남대학교 기계공학부 (2022.03~)"
   joined: "Joined EMCS in May 2026"
   joined_ko: "2026.05 연구실 합류"
+  interest: "Motor Control / EV Drivetrain"
   email: "202202185@o.cnu.ac.kr"
+  photo: "assets/img/team/jinsoo-park.jpg"
 
 - group: "undergrad"
   name: "Shinhaeng Lee"
